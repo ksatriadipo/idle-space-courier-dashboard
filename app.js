@@ -900,7 +900,7 @@
   function snapshotMismatch(data, m) {
     if (!m || !m.snapshot_id) return [];
     return Object.keys(data || {}).filter(function (k) {
-      return (data[k] || []).some(function (r) { return Object.prototype.hasOwnProperty.call(r, 'snapshot_id') && r.snapshot_id !== m.snapshot_id; });
+      return Array.isArray(data[k]) && data[k].some(function (r) { return Object.prototype.hasOwnProperty.call(r, 'snapshot_id') && r.snapshot_id !== m.snapshot_id; });
     }).sort();
   }
   function acceptanceKinds(tasks) {
@@ -970,6 +970,39 @@
       workerBlockers: (workers || []).filter(function (w) { return w.needs_director === 'yes' || w.state === 'BLOCKED'; })
     };
   }
+  function blockerGroups(tasks, groups) {
+    var listed = {}, by = {}, dep = dependents(tasks);
+    var openRows = tasks.filter(function (t) { return isLaunch(t) && t.status !== 'DONE' && t.status !== 'CANCELLED'; });
+    tasks.forEach(function (t) { by[t.task_id] = t; });
+    (groups || []).forEach(function (g) { (g.task_ids || []).forEach(function (id) { if (!listed[id]) listed[id] = g; }); });
+    var buckets = (groups || []).map(function (g) { return { group: g.name || ('Group ' + g.group), decision: g.decision || '', task_ids: (g.task_ids || []).slice(), _open_ids: [], status_mix: {}, open_rows: 0, remaining_h: 0, closable_h: 0, unlock_h: 0 }; });
+    var unmapped = { group: 'Unmapped', decision: '', task_ids: [], _open_ids: [], status_mix: {}, open_rows: 0, remaining_h: 0, closable_h: 0, unlock_h: 0 };
+    function add(b, t) {
+      var h = effC(t.effort_base_h) / 100;
+      b._open_ids.push(t.task_id); if (b.group === 'Unmapped') b.task_ids.push(t.task_id); b.open_rows++; b.status_mix[t.status] = (b.status_mix[t.status] || 0) + 1;
+      if (['PLANNED', 'READY', 'HOLD', 'BLOCKED', 'IN_PROGRESS'].indexOf(t.status) >= 0) b.remaining_h += h; else b.closable_h += h;
+    }
+    openRows.forEach(function (t) { var g = listed[t.task_id], ix = g ? (groups || []).indexOf(g) : -1; add(ix >= 0 ? buckets[ix] : unmapped, t); });
+    buckets.push(unmapped);
+    var bucketById = {};
+    buckets.forEach(function (b) { b._open_ids.forEach(function (id) { bucketById[id] = b; }); });
+    buckets.forEach(function (b) {
+      var seen = {}, stack = [];
+      b._open_ids.forEach(function (id) { stack = stack.concat(dep[id] || []); });
+      while (stack.length) {
+        var id = stack.pop(); if (seen[id]) continue; seen[id] = 1;
+        if (by[id] && bucketById[id] && bucketById[id] !== b && ['PLANNED', 'READY', 'HOLD', 'BLOCKED', 'IN_PROGRESS'].indexOf(by[id].status) >= 0) b.unlock_h += effC(by[id].effort_base_h) / 100;
+        stack = stack.concat(dep[id] || []);
+      }
+      b.unlock_h = Math.round((b.unlock_h + b.remaining_h) * 100) / 100;
+      b.remaining_h = Math.round(b.remaining_h * 100) / 100; b.closable_h = Math.round(b.closable_h * 100) / 100; delete b._open_ids;
+    });
+    return buckets.sort(function (a, b) {
+      if (a.group === 'Unmapped') return b.group === 'Unmapped' ? 0 : 1;
+      if (b.group === 'Unmapped') return -1;
+      return b.unlock_h - a.unlock_h || a.group.localeCompare(b.group);
+    });
+  }
   function decNum(id) { var m = /^D-(\d+)$/.exec(id || ''); return m ? +m[1] : -1; }
   function decisionIndex(decs) { var m = {}; (decs || []).forEach(function (d) { m[d.decision_id] = d; }); return m; }
   function decisionsFor(task, idx) {
@@ -998,6 +1031,7 @@
     out.decisionsAll = decisionRefs(tasks.filter(isExec), 12);
     out.kinds = acceptanceKinds(tasks);
     out.action = actionCenter(tasks, data.workers || []);
+    out.blockerGroups = blockerGroups(tasks, data.blocker_groups && data.blocker_groups.groups);
     out.blockers = blockerImpact(tasks); out.inherited = inheritedBlocks(tasks);
     return out;
   }
@@ -1468,6 +1502,17 @@
       tile(A.blockers.length, 'Critical blockers (hold / blocked on the launch path)', A.blockers.length ? 'bad' : 'ok'),
       tile(A.workerBlockers.length, 'Worker blockers needing the Director', A.workerBlockers.length ? 'bad' : 'ok')
     ]);
+    b = $('ac-bg-body'); b.replaceChildren();
+    if (!state.data.blocker_groups || !state.data.blocker_groups.groups) emptyRow(b, 6, 'Root-blocker groups unavailable');
+    else state.calc.blockerGroups.forEach(function (g) {
+      var tr = b.insertRow(), name = el('button', { type: 'button', cls: 'bg-expand', text: g.group }); tr.className = 'bg-row';
+      var c = tr.insertCell(); c.setAttribute('data-label', 'Group'); c.appendChild(name);
+      c = tr.insertCell(); c.setAttribute('data-label', 'Decision needed'); c.textContent = g.decision;
+      [[g.open_rows, 'Open rows'], [fmtH(g.remaining_h), 'Remaining h'], [fmtH(g.closable_h), 'Closable h'], [fmtH(g.unlock_h), 'Unlock h']].forEach(function (v) { var x = tr.insertCell(); x.className = 'num'; x.setAttribute('data-label', v[1]); x.textContent = v[0]; });
+      name.setAttribute('aria-expanded', 'false');
+      name.addEventListener('click', function () { var next = tr.nextElementSibling; if (next && next.className === 'bg-detail') { next.parentNode.removeChild(next); name.setAttribute('aria-expanded', 'false'); return; }
+        var detail = doc.createElement('tr'); detail.className = 'bg-detail'; var cell = detail.insertCell(); cell.colSpan = 6; cell.setAttribute('data-label', 'Task IDs'); cell.appendChild(idList(g.task_ids, taskButton)); tr.parentNode.insertBefore(detail, tr.nextSibling); name.setAttribute('aria-expanded', 'true'); });
+    });
     b = $('ac-dec-body'); b.replaceChildren();
     var TRI = { ready: 'READY FOR DIRECTOR DECISION', waiting: 'WAITING FOR EVIDENCE / DEPENDENCIES', future: 'FUTURE / NOT ACTIONABLE' };
     ['ready', 'waiting', 'future'].forEach(function (k) {
@@ -1844,7 +1889,7 @@
 
   function datasetFromTexts(texts) {
     var d = {};
-    Object.keys(texts).forEach(function (n) { d[n.replace(/\.csv$/, '')] = parseCSV(texts[n]).rows; });
+    Object.keys(texts).forEach(function (n) { if (n === 'blocker_groups.json') { d.blocker_groups = JSON.parse(texts[n]); return; } d[n.replace(/\.csv$/, '')] = parseCSV(texts[n]).rows; });
     return d;
   }
 
@@ -1880,7 +1925,7 @@
     decisionRefs: decisionRefs, sortRegister: sortRegister, SORT_KEYS: SORT_KEYS,
     isDeferred: isDeferred, isLaunch: isLaunch, bucket: bucket, techReason: techReason, launchKpi: launchKpi, effortSplit: effortSplit,
     launchMilestones: launchMilestones, realitySummary: realitySummary, progressReality: progressReality, fmtH: fmtH,
-    blockerImpact: blockerImpact, inheritedBlocks: inheritedBlocks,
+    blockerImpact: blockerImpact, inheritedBlocks: inheritedBlocks, blockerGroups: blockerGroups,
     freshness: freshness, fmtUtcWib: fmtUtcWib, snapshotMismatch: snapshotMismatch, acceptanceKinds: acceptanceKinds, actionCenter: actionCenter,
     decisionIndex: decisionIndex, decisionsFor: decisionsFor, filterDecisions: filterDecisions, splitIds: splitIds, KIND_ORDER: KIND_ORDER,
     stackLabels: stackLabels, accPreview: accPreview, accStatusLine: accStatusLine, ACC_PREVIEW: ACC_PREVIEW

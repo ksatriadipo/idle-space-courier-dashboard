@@ -1,0 +1,201 @@
+{
+ "source": "D-278 refresh of the D-276 dependency unlock matrix",
+ "groups": [
+  {
+   "group": 1,
+   "name": "ADB device sitting (D-264 HOLD)",
+   "decision": "Director ADB GO + one battery sitting (S1b / S1b2 APK, T8/T9 thresholds); fresh pre-test backup",
+   "task_ids": [
+    "TEC-033",
+    "TEC-073",
+    "TEC-075",
+    "UXC-032",
+    "TEC-050-P0",
+    "TEC-050-P1",
+    "TEC-050-P2",
+    "TEC-050-P3",
+    "TEC-050-FIX",
+    "QD-03",
+    "RC-ENDURANCE",
+    "GLT-085",
+    "GLT-091",
+    "GLT-095",
+    "TEC-050-A7",
+    "W2B3-ADB1",
+    "GLT-031-SKYMEM",
+    "GO-DEVICE-S1",
+    "S1-BUILD",
+    "GO-ADB-S1B",
+    "TEC-084-B",
+    "PERF-REVEAL-MEM",
+    "S1B2-BUILD",
+    "GLT-P3D-DEVICE",
+    "DEVICE-PKG",
+    "DEVICE-THRESHOLDS"
+   ]
+  },
+  {
+   "group": 2,
+   "name": "GP production HOLD (D-072 item 8) + GP design inputs",
+   "decision": "Director GO-W2B3-SCH (R4 + schema 5), then GO-GP-RUNTIME; answer the SYS-032 family design inputs",
+   "task_ids": [
+    "SYS-036",
+    "SYS-037",
+    "SYS-039",
+    "SYS-040",
+    "TEC-032",
+    "UXC-013",
+    "UXC-014",
+    "UXC-022",
+    "AST-WP-10",
+    "AST-WP-12",
+    "GAP-GP-ENG",
+    "GAP-QA-EDGE",
+    "W2B3-R4",
+    "W2B3-SCH5",
+    "GO-W2B3-SCH",
+    "GO-GP-RUNTIME"
+   ]
+  },
+  {
+   "group": 3,
+   "name": "Release identity (UXC-050) + Play account",
+   "decision": "Director inputs: support e-mail, privacy URL, legal review; Play Console self-check",
+   "task_ids": [
+    "UXC-050",
+    "GTM-PLAY-ACCOUNT",
+    "GTM-CLOSED-TEST",
+    "GTM-LANDING"
+   ]
+  },
+  {
+   "group": 4,
+   "name": "Production build / signing HOLD (D-263 DEC-01)",
+   "decision": "Director GO for execute mode + signing key custody; first signed AAB",
+   "task_ids": [
+    "TEC-080",
+    "TEC-083",
+    "TEC-088",
+    "AST-WP-18",
+    "GAP-REL-PIPE",
+    "GTM-TRAILER"
+   ]
+  },
+  {
+   "group": 5,
+   "name": "Human playtest",
+   "decision": "Director schedules testers / sittings (bots do not replace humans)",
+   "task_ids": [
+    "W2B-V1PT",
+    "GLT-097",
+    "MD1-HUMAN-PLAYTEST"
+   ]
+  },
+  {
+   "group": 6,
+   "name": "Sector reward / skin scope (D-069 D4/D5)",
+   "decision": "Director: defer the TEC-054 residual (skin effects / kits) and sector reward art; decide SYS-020 earned vs held",
+   "task_ids": [
+    "SYS-020",
+    "TEC-052",
+    "TEC-054",
+    "TEC-064",
+    "AST-WP-14",
+    "AST-WP03-RUNTIME"
+   ]
+  },
+  {
+   "group": 7,
+   "name": "Director visual acceptance",
+   "decision": "One review sitting on the existing capture sheets and the D-267 playable candidate",
+   "task_ids": [
+    "TEC-012",
+    "TEC-020",
+    "UXC-031",
+    "QD-02",
+    "GLT-057",
+    "GLT-093",
+    "GLT-101",
+    "GLT-102",
+    "GLT-143",
+    "MD1-P5",
+    "GL100-ZONE-VISUALS",
+    "R10-D1"
+   ]
+  },
+  {
+   "group": 9,
+   "name": "G-LP0 Living Planets gate (D-142 NO-GO)",
+   "decision": "Director G-LP0 decision (re-present after TEC-062 + TEC-073 device)",
+   "task_ids": [
+    "TEC-053",
+    "TEC-055",
+    "AST-WP-08",
+    "GO-G-LP0"
+   ]
+  },
+  {
+   "group": 8,
+   "name": "Independent now",
+   "decision": "None (no Director decision, no ADB, no HOLD)",
+   "task_ids": [
+    "GL100-ROCKET-EXPORT",
+    "GTM-ASO"
+   ]
+  },
+  {
+   "group": 10,
+   "name": "System / UX design decisions",
+   "decision": "Director answers on open design questions",
+   "task_ids": [
+    "SYS-013",
+    "SYS-015",
+    "TEC-086",
+    "UXC-003",
+    "UXC-040",
+    "AST-WP-16",
+    "QD-06",
+    "QD-07",
+    "QD-06-A-CAND"
+   ]
+  },
+  {
+   "group": 11,
+   "name": "Economy decision",
+   "decision": "Director: production economy GO for Scenario R (ECON-R-IMPL) and pricing finality",
+   "task_ids": [
+    "GAP-ECON-RESIM",
+    "GLT-113",
+    "GLT-115",
+    "ZONE-PRICING-Z3-5",
+    "ECON-REASSESS",
+    "ECON-R-IMPL"
+   ]
+  },
+  {
+   "group": 12,
+   "name": "Infra merge GO (D-175)",
+   "decision": "Director GO to merge [branch]; MCK expansion stays HOLD",
+   "task_ids": [
+    "INFRA-CC-EVIDENCE",
+    "INFRA-MCK"
+   ]
+  },
+  {
+   "group": 13,
+   "name": "Milestone / release gates (follow upstream)",
+   "decision": "None directly: the Lead records each gate once its upstream rows close",
+   "task_ids": [
+    "TEC-111",
+    "TEC-112",
+    "TEC-114",
+    "TEC-115",
+    "UXC-090",
+    "UXC-091",
+    "GAP-GATE-MLGA",
+    "GAP-REL-PUB",
+    "GLT-120"
+   ]
+  }
+ ]
+}

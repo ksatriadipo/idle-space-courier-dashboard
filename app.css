@@ -464,6 +464,9 @@ table.src td:nth-child(4), table.src td:nth-child(5) { color: var(--ink-2); font
   table.stack tr.ac-group td { background: none !important; border-bottom: 2px solid var(--axis); }
   table.stack tr.detail { padding: 0; margin-top: -6px; }
   table.stack tr.detail > td { border-radius: 0 0 12px 12px; padding: 10px 12px; }
+  .bg-expand { border: 0; padding: 0; background: transparent; color: var(--accent-ink); font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+  table.bg-table .bg-detail { display: block; }
+  table.bg-table .bg-detail td { border-radius: 0 0 12px 12px; }
   .ac-dec tr.ac-row-ready { border-left: 4px solid var(--warning); background: color-mix(in srgb, var(--warning) 9%, var(--surface-2)); }
   .ac-dec tr.ac-row-ready > td:first-child { box-shadow: none; padding-left: 0; }
   .ac-dec tr.ac-row-ready > td { background: transparent; }
