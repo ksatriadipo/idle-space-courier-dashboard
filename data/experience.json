@@ -1,13 +1,13 @@
 {
  "source": "[branch]:[path] + boredom_risks.json (D-281A, Codex fun audit, Lead-reviewed)",
- "updated": "2026-12-03 15:45 WIB",
+ "updated": "2026-12-03 17:15 WIB",
  "phase": "final",
  "human_validation": "NOT_VALIDATED",
- "note": "FUN7 final provisional (independent Codex verdict: better built, still not yet proven enjoyable). Baselines: FUN1 31.8 / 52.0 / 41.9, FUN2 current build 35.7 / 52.0 / 43.9",
+ "note": "FUN7 + FUN8 final provisional (independent Codex verdict: better built, still not yet proven enjoyable). Baselines: FUN1 31.8 / 52.0 / 41.9, FUN2 current build 35.7 / 52.0 / 43.9",
  "overall": {
   "campaign": 43.7,
-  "arcade": 53.2,
-  "combined": 48.5
+  "arcade": 54.4,
+  "combined": 49.0
  },
  "baseline": {
   "campaign": 31.8,
@@ -35,7 +35,7 @@
    "name": "Variety",
    "weight": 12,
    "campaign": 3,
-   "arcade": 7,
+   "arcade": 8,
    "evidence": "B",
    "confidence": "low"
   },
@@ -292,8 +292,8 @@
   },
   {
    "id": "AR-12",
-   "title": "Arcade battlefield identity: 11 of 15 stages profiled (pincer / relay / corridor / convoy / siege)",
-   "status": "merged (AQ 280/280, PP 48/48, iso 11/11); 3 more stages in progress",
+   "title": "Arcade 15/15 tactical identities (14 profiled + tutorial; pincer / relay / corridor / convoy / siege)",
+   "status": "merged (AQ 280/280, PP 48/48, iso 11/11)",
    "owner": "arcade worker"
   },
   {
@@ -323,7 +323,7 @@
   {
    "id": "DQ-281A",
    "title": "Economy simulation + optional active interaction",
-   "status": "Director decision queued",
+   "status": "Director decision queued; economy sim done (presence x2 recommended)",
    "owner": "director"
   },
   {
@@ -331,6 +331,12 @@
    "title": "Cross-system journeys A-E, H (34 checks) + J-1 Hangar tap fix",
    "status": "merged (suite 3308/3308)",
    "owner": "Lead"
+  },
+  {
+   "id": "APK-r2",
+   "title": "D281-CAMPAIGN-DEV-CANDIDATE r2 ([commit])",
+   "status": "built, not installed (ADB HOLD)",
+   "owner": "Director"
   }
  ],
  "gate": [
