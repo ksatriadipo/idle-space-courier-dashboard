@@ -1,9 +1,9 @@
 {
  "source": "[branch]:[path] + boredom_risks.json (D-281A, Codex fun audit, Lead-reviewed)",
- "updated": "2026-12-04 03:00",
- "phase": "final",
+ "updated": "2026-12-04 06:20",
+ "phase": "d283",
  "human_validation": "NOT_VALIDATED",
- "note": "D-282 in progress: scores unchanged until the independent Codex re-assessment (FUN11). FUN7 + FUN8 final provisional (independent Codex verdict: better built, still not yet proven enjoyable). Baselines: FUN1 31.8 / 52.0 / 41.9, FUN2 current build 35.7 / 52.0 / 43.9",
+ "note": "FUN13 (D-283): shipped baseline with all flags OFF unchanged at 43.7 / 54.4 / 49.05; Combined candidate profile 48.3 / 54.4 / 51.35 (provisional AI assessment, NOT_VALIDATED). Codex: dispatch may be too rare to matter; insight is guidance, not a trade-off; presence2i is a speed-up. Baselines: FUN1 31.8 / 52.0 / 41.9",
  "overall": {
   "campaign": 43.7,
   "arcade": 54.4,
@@ -111,7 +111,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "candidate (dispatch prototype, flag OFF)",
+   "status": "open (dispatch candidate, flag OFF)",
    "owner": "unity-worker"
   },
   {
@@ -120,7 +120,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "candidate (presence2i profile)",
+   "status": "partially_addressed",
    "owner": "unity-worker"
   },
   {
@@ -129,7 +129,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "candidate (presence2i: foreground alone no longer pays)",
+   "status": "candidate",
    "owner": "director"
   },
   {
@@ -138,7 +138,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "root cause found; route-focus sim in progress",
+   "status": "partially_addressed",
    "owner": "unity-worker"
   },
   {
@@ -174,7 +174,7 @@
    "mode": "Campaign",
    "phase": "B",
    "severity": "H",
-   "status": "candidate (presence2i shortens late dwell in sim)",
+   "status": "candidate",
    "owner": "director"
   },
   {
@@ -237,7 +237,7 @@
    "mode": "Arcade",
    "phase": "A",
    "severity": "M",
-   "status": "open",
+   "status": "candidate",
    "owner": "unity-worker"
   },
   {
@@ -474,9 +474,9 @@
    "id": "GX282-NARR",
    "area": "Narrative",
    "title": "Saga I emotional arc, Veyra escalation, dialogue and Campaign beat candidates",
-   "evidence": "A design",
-   "status": "CANDIDATE (canon HOLD)",
-   "result": "Diagnosis: one briefing template, Veyra repeats her thesis, victory lines restate results"
+   "evidence": "C captures + AQ rows",
+   "status": "IMPLEMENTED behind flag (canon HOLD)",
+   "result": "16 Arcade stages, 46 Veyra lines on existing hooks, 18 await a placement decision"
   },
   {
    "id": "CODEX-F9",
@@ -514,9 +514,25 @@
    "id": "GX283-VOICE",
    "area": "Voice",
    "title": "Voice Acting V2: root cause, Voice Bible V2, 12-emotion matrix, backend comparison, staged audition",
-   "evidence": "B objective proxies; D human = REJECTED (D-280 set)",
-   "status": "IN_PROGRESS",
-   "result": "D-280 voices HUMAN_REJECTED (VQI 16/100): eSpeak references, emotion = speed only, -18 LUFS flattening, Veyra cast at 142-155 Hz"
+   "evidence": "B objective proxies + Codex FUN14 review; D human pending",
+   "status": "Stage 1 IMPLEMENTED (auditions), HUMAN_VALIDATION_PENDING",
+   "result": "CosyVoice 2 (Apache-2.0) + fixed GPT-SoVITS; 144 Veyra/Juno en+ja clips; provisional picks Veyra C 232 Hz, Juno B 236 Hz; 11 hard-rejected (Veyra A male range); review.html with listening order"
+  },
+  {
+   "id": "GX283-LOC",
+   "area": "Localisation",
+   "title": "Campaign UI and data strings through Loc (3 batches) + Arcade Loc shim",
+   "evidence": "C captures ja/id + guard QA rows",
+   "status": "IMPLEMENTED (candidates native_review_pending)",
+   "result": "Campaign 225 new keys x4, en byte-identical; Arcade id 81/898, ja/zh 0; planet-name convention needs a Director decision"
+  },
+  {
+   "id": "GX282-APK",
+   "area": "Build",
+   "title": "D283x experimental dev APK (Baseline / Presence / Active / Combined)",
+   "evidence": "C build + hash checks",
+   "status": "BUILT ([commit]), device install HOLD",
+   "result": "62.4 MB from [commit]; D0 / S1b2 / D279 / D281r3 unchanged"
   }
  ],
  "human_queue": [
@@ -533,7 +549,7 @@
   {
    "id": "HQ-3",
    "title": "Listening pass on Voice Acting V2 Stage-1 auditions (Veyra, Juno)",
-   "status": "pending (review page in preparation)"
+   "status": "ready: review.html (Stage 1, Veyra + Juno)"
   },
   {
    "id": "HQ-4",
