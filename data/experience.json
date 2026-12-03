@@ -1,0 +1,328 @@
+{
+ "source": "[branch]:[path] + boredom_risks.json (D-281A, Codex fun audit, Lead-reviewed)",
+ "updated": "2026-12-03 08:34 WIB",
+ "phase": "baseline",
+ "human_validation": "NOT_VALIDATED",
+ "note": "FUN1 baseline. Several Campaign findings used pre-D-278 evidence; a current-build re-baseline (FUN2) is running",
+ "overall": {
+  "campaign": 31.8,
+  "arcade": 52.0,
+  "combined": 41.9
+ },
+ "baseline": {
+  "campaign": 31.8,
+  "arcade": 52.0,
+  "combined": 41.9
+ },
+ "dimensions": [
+  {
+   "name": "Core gameplay",
+   "weight": 15,
+   "campaign": 4,
+   "arcade": 5,
+   "evidence": "B",
+   "confidence": "med"
+  },
+  {
+   "name": "Progression",
+   "weight": 12,
+   "campaign": 4,
+   "arcade": 5,
+   "evidence": "B",
+   "confidence": "med"
+  },
+  {
+   "name": "Variety",
+   "weight": 12,
+   "campaign": 3,
+   "arcade": 6,
+   "evidence": "B",
+   "confidence": "low"
+  },
+  {
+   "name": "Reward",
+   "weight": 10,
+   "campaign": 3,
+   "arcade": 5,
+   "evidence": "B",
+   "confidence": "med"
+  },
+  {
+   "name": "Story",
+   "weight": 10,
+   "campaign": 2,
+   "arcade": 5,
+   "evidence": "A",
+   "confidence": "low"
+  },
+  {
+   "name": "Replayability",
+   "weight": 8,
+   "campaign": 3,
+   "arcade": 5,
+   "evidence": "B",
+   "confidence": "low"
+  },
+  {
+   "name": "Agency",
+   "weight": 8,
+   "campaign": 4,
+   "arcade": 6,
+   "evidence": "B",
+   "confidence": "low"
+  },
+  {
+   "name": "Character",
+   "weight": 7,
+   "campaign": 2,
+   "arcade": 5,
+   "evidence": "A",
+   "confidence": "low"
+  },
+  {
+   "name": "AV",
+   "weight": 7,
+   "campaign": 3,
+   "arcade": 5,
+   "evidence": "B",
+   "confidence": "low"
+  },
+  {
+   "name": "Pacing",
+   "weight": 6,
+   "campaign": 3,
+   "arcade": 5,
+   "evidence": "B",
+   "confidence": "med"
+  },
+  {
+   "name": "Discovery",
+   "weight": 5,
+   "campaign": 3,
+   "arcade": 5,
+   "evidence": "B",
+   "confidence": "low"
+  }
+ ],
+ "risks": [
+  {
+   "id": "BR-01",
+   "title": "repeated tap, boost, upgrade loop",
+   "mode": "Campaign",
+   "phase": "D",
+   "severity": "H",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-02",
+   "title": "leaves when credits/progression slow",
+   "mode": "Campaign",
+   "phase": "D",
+   "severity": "H",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-03",
+   "title": "leaves game running while income accrues",
+   "mode": "Campaign",
+   "phase": "D",
+   "severity": "H",
+   "status": "candidate",
+   "owner": "director"
+  },
+  {
+   "id": "BR-04",
+   "title": "buys default item without deliberation",
+   "mode": "Campaign",
+   "phase": "D",
+   "severity": "H",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-05",
+   "title": "ignores repeated small reward",
+   "mode": "Campaign",
+   "phase": "D",
+   "severity": "H",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-06",
+   "title": "stops looking at static world",
+   "mode": "Campaign",
+   "phase": "E",
+   "severity": "H",
+   "status": "candidate",
+   "owner": "director"
+  },
+  {
+   "id": "BR-07",
+   "title": "misses current objective/reward",
+   "mode": "Campaign",
+   "phase": "E",
+   "severity": "H",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-08",
+   "title": "abandons long sector gates",
+   "mode": "Campaign",
+   "phase": "B",
+   "severity": "H",
+   "status": "candidate",
+   "owner": "director"
+  },
+  {
+   "id": "BR-09",
+   "title": "misses part/rocket milestone",
+   "mode": "Campaign",
+   "phase": "E",
+   "severity": "H",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-10",
+   "title": "stops anticipating deliveries/upgrades",
+   "mode": "Campaign",
+   "phase": "D",
+   "severity": "M",
+   "status": "open",
+   "owner": "codex"
+  },
+  {
+   "id": "BR-11",
+   "title": "misses collection/sector reveals",
+   "mode": "Campaign",
+   "phase": "E",
+   "severity": "M",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-12",
+   "title": "mutes repeated loops/ticks",
+   "mode": "Campaign",
+   "phase": "B",
+   "severity": "M",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-13",
+   "title": "skips long dialogue",
+   "mode": "Arcade",
+   "phase": "A",
+   "severity": "M",
+   "status": "candidate",
+   "owner": "director"
+  },
+  {
+   "id": "BR-14",
+   "title": "stops shopping when choices feel like chores",
+   "mode": "Campaign",
+   "phase": "B",
+   "severity": "M",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-15",
+   "title": "uses same turret plan every wave",
+   "mode": "Arcade",
+   "phase": "A",
+   "severity": "M",
+   "status": "open",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "BR-16",
+   "title": "does not care about crew/civilians",
+   "mode": "Arcade",
+   "phase": "A",
+   "severity": "M",
+   "status": "candidate",
+   "owner": "director"
+  },
+  {
+   "id": "BR-17",
+   "title": "skips FTUE instruction",
+   "mode": "Campaign",
+   "phase": "A",
+   "severity": "L",
+   "status": "open",
+   "owner": "unity-worker"
+  }
+ ],
+ "improvements": [
+  {
+   "id": "E1-1",
+   "title": "Upgrade feedback visible in the world",
+   "status": "spec (FUN2)",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "E1-2",
+   "title": "Next goal above the fold",
+   "status": "spec (FUN2)",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "E1-3",
+   "title": "Reward presentation tiers",
+   "status": "data ready (reward_tiers.json)",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "E1-4",
+   "title": "Juno contextual reactions (4 languages, cooldown)",
+   "status": "data ready (juno_reactions.json)",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "A-8",
+   "title": "Upgrade SFX pitch by tier, income-tick cooldown",
+   "status": "in progress (audio package)",
+   "owner": "Worker A"
+  },
+  {
+   "id": "AR-12",
+   "title": "Arcade strategy-transfer check (Ore Run, Beacon Drift)",
+   "status": "open",
+   "owner": "arcade worker"
+  },
+  {
+   "id": "DQ-11",
+   "title": "Optional active route interaction",
+   "status": "Director queue candidate",
+   "owner": "director"
+  }
+ ],
+ "gate": [
+  {
+   "area": "Campaign player journey",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Arcade stage diversity",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Narrative and characters",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Reward and progression",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Audio and voice",
+   "status": "REVIEW_REQUIRED"
+  }
+ ]
+}

@@ -1494,6 +1494,44 @@
     }
   }
 
+  // D-281A: Game Experience & Fun Factor (experience.json); an AI assessment shown apart from launch %
+  function renderExperience() {
+    var E = state.data.experience, b, sc = function (v) { return typeof v === 'number' ? String(v) : 'NOT_VALIDATED'; };
+    if (!E) { fill('exp-tiles', [tile('—', 'Experience scorecard not published yet', 'warn')]); return; }
+    var o = E.overall || {}, base = E.baseline || {}, cls = function (v) { return typeof v !== 'number' ? 'warn' : v >= 80 ? 'ok' : v >= 65 ? 'warn' : 'bad'; };
+    var delta = function (k) { return typeof o[k] === 'number' && typeof base[k] === 'number' && E.phase !== 'baseline' ? ' (baseline ' + base[k] + ')' : ''; };
+    fill('exp-tiles', [
+      tile(sc(o.combined), 'Combined provisional score / 100' + delta('combined') + ', target 80', cls(o.combined)),
+      tile(sc(o.campaign), 'Campaign' + delta('campaign'), cls(o.campaign)),
+      tile(sc(o.arcade), 'Arcade' + delta('arcade'), cls(o.arcade)),
+      tile((E.risks || []).filter(function (r) { return r.severity === 'H' && r.status !== 'fixed'; }).length, 'Open high-severity boredom risks', (E.risks || []).some(function (r) { return r.severity === 'H' && r.status !== 'fixed'; }) ? 'bad' : 'ok'),
+      tile(E.human_validation || 'NOT_VALIDATED', 'Human playtest validation', E.human_validation === 'VALIDATED' ? 'ok' : 'warn')
+    ]);
+    if (E.note || E.phase) $('exp-note').appendChild(doc.createTextNode(' Phase: ' + (E.phase || '—') + (E.updated ? ', updated ' + E.updated : '') + (E.note ? '. ' + E.note : '') + '.'));
+    b = $('exp-dim-body'); b.replaceChildren();
+    if (!(E.dimensions || []).length) emptyRow(b, 6, 'No dimension scores yet');
+    (E.dimensions || []).forEach(function (d) {
+      var tr = b.insertRow();
+      [[d.name, 'Dimension', ''], [d.weight, 'Weight', 'num'], [sc(d.campaign), 'Campaign', 'num'], [sc(d.arcade), 'Arcade', 'num'], [d.evidence, 'Evidence', ''], [d.confidence, 'Confidence', '']].forEach(function (v) {
+        var c = tr.insertCell(); c.textContent = v[0] == null ? '—' : v[0]; c.setAttribute('data-label', v[1]); if (v[2]) c.className = v[2];
+        if ((v[1] === 'Campaign' || v[1] === 'Arcade') && Number(v[0]) < 7) c.className = (c.className ? c.className + ' ' : '') + 'bad';
+      });
+    });
+    b = $('exp-risk-body'); b.replaceChildren();
+    if (!(E.risks || []).length) emptyRow(b, 4, 'No risks registered yet');
+    (E.risks || []).forEach(function (r) {
+      var tr = b.insertRow(), c = tr.insertCell(); c.setAttribute('data-label', 'Risk'); c.textContent = r.id + ' ' + r.title;
+      c = tr.insertCell(); c.setAttribute('data-label', 'Mode · phase'); c.textContent = r.mode + ' · ' + r.phase;
+      c = tr.insertCell(); c.setAttribute('data-label', 'Severity'); c.textContent = r.severity;
+      c = tr.insertCell(); c.setAttribute('data-label', 'Status'); c.textContent = r.status;
+    });
+    b = $('exp-imp-body'); b.replaceChildren();
+    var items = (E.improvements || []).map(function (i) { return [i.id + ' ' + i.title, i.owner, i.status]; })
+      .concat((E.gate || []).map(function (g) { return ['Gate: ' + g.area, 'Lead + Codex', g.status]; }));
+    if (!items.length) emptyRow(b, 3, 'No improvements recorded yet');
+    items.forEach(function (v) { var tr = b.insertRow(); ['Item', 'Owner', 'Status'].forEach(function (l, k) { var c = tr.insertCell(); c.setAttribute('data-label', l); c.textContent = v[k] || '—'; }); });
+  }
+
   function renderAction() {
     var A = state.calc.action, b;
     fill('ac-tiles', [
@@ -1889,7 +1927,7 @@
 
   function datasetFromTexts(texts) {
     var d = {};
-    Object.keys(texts).forEach(function (n) { if (n === 'blocker_groups.json') { d.blocker_groups = JSON.parse(texts[n]); return; } d[n.replace(/\.csv$/, '')] = parseCSV(texts[n]).rows; });
+    Object.keys(texts).forEach(function (n) { if (/\.json$/.test(n)) { d[n.replace(/\.json$/, '')] = JSON.parse(texts[n]); return; } d[n.replace(/\.csv$/, '')] = parseCSV(texts[n]).rows; });
     return d;
   }
 
@@ -1904,7 +1942,7 @@
       state.calc = computeAll(state.data);
       state.decIdx = decisionIndex(state.data.decisions);
       state.byId = {}; state.data.tasks.forEach(function (t) { state.byId[t.task_id] = t; });
-      renderFreshness(); renderHeader(); renderAction(); renderWorkers(); renderTables(); setupFilters(); renderDecisions(); renderKinds(); renderRegister(); renderSources(); renderCharts();
+      renderFreshness(); renderHeader(); renderAction(); renderExperience(); renderWorkers(); renderTables(); setupFilters(); renderDecisions(); renderKinds(); renderRegister(); renderSources(); renderCharts();
       disclose(doc); labelTables(doc);
       var t; win.addEventListener('resize', function () { win.clearTimeout(t); t = win.setTimeout(renderCharts, 150); });
       win.setInterval(renderFreshness, 5 * 60 * 1000);   // the STALE banner follows the viewer's clock while the page stays open
