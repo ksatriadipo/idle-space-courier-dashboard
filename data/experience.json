@@ -1,13 +1,13 @@
 {
  "source": "[branch]:[path] + boredom_risks.json (D-281A, Codex fun audit, Lead-reviewed)",
- "updated": "2026-12-03 11:13 WIB",
- "phase": "post_e1",
+ "updated": "2026-12-03 13:43 WIB",
+ "phase": "post_batch2",
  "human_validation": "NOT_VALIDATED",
- "note": "Post-E1 independent rescore (FUN4). Current-build baseline 35.7 / 52.0 / 43.9; FUN1 first pass 31.8 / 52.0 / 41.9",
+ "note": "Batch-2 independent rescore (FUN5). Post-E1 39.8 / 52.0 / 45.9; FUN1 first pass 31.8 / 52.0 / 41.9",
  "overall": {
-  "campaign": 39.8,
+  "campaign": 43.7,
   "arcade": 52.0,
-  "combined": 45.9
+  "combined": 47.9
  },
  "baseline": {
   "campaign": 31.8,
@@ -26,7 +26,7 @@
   {
    "name": "Progression",
    "weight": 12,
-   "campaign": 5,
+   "campaign": 6,
    "arcade": 5,
    "evidence": "B",
    "confidence": "med"
@@ -50,7 +50,7 @@
   {
    "name": "Story",
    "weight": 10,
-   "campaign": 2,
+   "campaign": 4,
    "arcade": 5,
    "evidence": "A",
    "confidence": "low"
@@ -74,7 +74,7 @@
   {
    "name": "Character",
    "weight": 7,
-   "campaign": 3,
+   "campaign": 4,
    "arcade": 5,
    "evidence": "A",
    "confidence": "low"
@@ -281,7 +281,7 @@
   {
    "id": "E1-4",
    "title": "Juno contextual reactions (4 languages, cooldown)",
-   "status": "implemented + merged (portrait + voice in progress)",
+   "status": "merged with portraits + voice runtime; real line reads in progress",
    "owner": "unity-worker"
   },
   {
@@ -305,7 +305,7 @@
   {
    "id": "FUN3",
    "title": "Campaign story beats (26, 4 languages, Lead-corrected translations)",
-   "status": "data ready; wiring after the voice package",
+   "status": "wired + merged (26 beats, 4 languages; suite 3271/3271)",
    "owner": "unity-worker"
   },
   {
@@ -313,28 +313,84 @@
    "title": "Original synthetic voice auditions (306 clips, 7 characters)",
    "status": "committed; listening + native review pending",
    "owner": "Director"
+  },
+  {
+   "id": "E3",
+   "title": "FUN4 fixes: lighter upgrade ring, one primary goal, one upgrade sound",
+   "status": "merged (suite 3258/3258)",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "DQ-281A",
+   "title": "Economy simulation + optional active interaction",
+   "status": "Director decision queued",
+   "owner": "director"
   }
  ],
  "gate": [
   {
-   "area": "Campaign player journey",
+   "area": "Campaign journey",
    "status": "REVIEW_REQUIRED"
   },
   {
-   "area": "Reward and progression",
+   "area": "Campaign pacing",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Reward",
    "status": "PASS_TECHNICAL"
+  },
+  {
+   "area": "Rocket ownership",
+   "status": "PASS_TECHNICAL"
+  },
+  {
+   "area": "Collection",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Living World",
+   "status": "PASS_TECHNICAL"
+  },
+  {
+   "area": "Main Menu",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Tutorial",
+   "status": "REVIEW_REQUIRED"
   },
   {
    "area": "Arcade stage diversity",
    "status": "REVIEW_REQUIRED"
   },
   {
-   "area": "Narrative and characters",
+   "area": "Enemy variety",
    "status": "REVIEW_REQUIRED"
   },
   {
-   "area": "Audio and voice",
+   "area": "Boss",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Narrative",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Characters",
+   "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Voice",
    "status": "HUMAN_VALIDATION_PENDING"
+  },
+  {
+   "area": "Audio",
+   "status": "HUMAN_VALIDATION_PENDING"
+  },
+  {
+   "area": "Replayability",
+   "status": "REVIEW_REQUIRED"
   }
  ]
 }
