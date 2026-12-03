@@ -1,13 +1,13 @@
 {
  "source": "[branch]:[path] + boredom_risks.json (D-281A, Codex fun audit, Lead-reviewed)",
- "updated": "2026-12-03 13:43 WIB",
- "phase": "post_batch2",
+ "updated": "2026-12-03 15:45 WIB",
+ "phase": "final",
  "human_validation": "NOT_VALIDATED",
- "note": "Batch-2 independent rescore (FUN5). Post-E1 39.8 / 52.0 / 45.9; FUN1 first pass 31.8 / 52.0 / 41.9",
+ "note": "FUN7 final provisional (independent Codex verdict: better built, still not yet proven enjoyable). Baselines: FUN1 31.8 / 52.0 / 41.9, FUN2 current build 35.7 / 52.0 / 43.9",
  "overall": {
   "campaign": 43.7,
-  "arcade": 52.0,
-  "combined": 47.9
+  "arcade": 53.2,
+  "combined": 48.5
  },
  "baseline": {
   "campaign": 31.8,
@@ -35,7 +35,7 @@
    "name": "Variety",
    "weight": 12,
    "campaign": 3,
-   "arcade": 6,
+   "arcade": 7,
    "evidence": "B",
    "confidence": "low"
   },
@@ -292,8 +292,8 @@
   },
   {
    "id": "AR-12",
-   "title": "Arcade battlefield identity: 8 of 15 stages profiled (Convoy / Boss Siege need code)",
-   "status": "4 more stages profiled; Arcade QA re-run after Lead geometry fixes",
+   "title": "Arcade battlefield identity: 11 of 15 stages profiled (pincer / relay / corridor / convoy / siege)",
+   "status": "merged (AQ 280/280, PP 48/48, iso 11/11); 3 more stages in progress",
    "owner": "arcade worker"
   },
   {
@@ -325,12 +325,18 @@
    "title": "Economy simulation + optional active interaction",
    "status": "Director decision queued",
    "owner": "director"
+  },
+  {
+   "id": "J-AH",
+   "title": "Cross-system journeys A-E, H (34 checks) + J-1 Hangar tap fix",
+   "status": "merged (suite 3308/3308)",
+   "owner": "Lead"
   }
  ],
  "gate": [
   {
    "area": "Campaign journey",
-   "status": "REVIEW_REQUIRED"
+   "status": "PASS_TECHNICAL"
   },
   {
    "area": "Campaign pacing",
@@ -362,7 +368,7 @@
   },
   {
    "area": "Arcade stage diversity",
-   "status": "REVIEW_REQUIRED"
+   "status": "PASS_TECHNICAL"
   },
   {
    "area": "Enemy variety",
@@ -370,7 +376,7 @@
   },
   {
    "area": "Boss",
-   "status": "REVIEW_REQUIRED"
+   "status": "PASS_TECHNICAL"
   },
   {
    "area": "Narrative",
