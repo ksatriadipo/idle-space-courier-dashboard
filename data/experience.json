@@ -1,13 +1,13 @@
 {
  "source": "[branch]:[path] + boredom_risks.json (D-281A, Codex fun audit, Lead-reviewed)",
- "updated": "2026-12-03 08:34 WIB",
- "phase": "baseline",
+ "updated": "2026-12-03 11:13 WIB",
+ "phase": "post_e1",
  "human_validation": "NOT_VALIDATED",
- "note": "FUN1 baseline. Several Campaign findings used pre-D-278 evidence; a current-build re-baseline (FUN2) is running",
+ "note": "Post-E1 independent rescore (FUN4). Current-build baseline 35.7 / 52.0 / 43.9; FUN1 first pass 31.8 / 52.0 / 41.9",
  "overall": {
-  "campaign": 31.8,
+  "campaign": 39.8,
   "arcade": 52.0,
-  "combined": 41.9
+  "combined": 45.9
  },
  "baseline": {
   "campaign": 31.8,
@@ -26,7 +26,7 @@
   {
    "name": "Progression",
    "weight": 12,
-   "campaign": 4,
+   "campaign": 5,
    "arcade": 5,
    "evidence": "B",
    "confidence": "med"
@@ -42,7 +42,7 @@
   {
    "name": "Reward",
    "weight": 10,
-   "campaign": 3,
+   "campaign": 6,
    "arcade": 5,
    "evidence": "B",
    "confidence": "med"
@@ -74,7 +74,7 @@
   {
    "name": "Character",
    "weight": 7,
-   "campaign": 2,
+   "campaign": 3,
    "arcade": 5,
    "evidence": "A",
    "confidence": "low"
@@ -82,7 +82,7 @@
   {
    "name": "AV",
    "weight": 7,
-   "campaign": 3,
+   "campaign": 6,
    "arcade": 5,
    "evidence": "B",
    "confidence": "low"
@@ -98,7 +98,7 @@
   {
    "name": "Discovery",
    "weight": 5,
-   "campaign": 3,
+   "campaign": 5,
    "arcade": 5,
    "evidence": "B",
    "confidence": "low"
@@ -120,7 +120,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "open",
+   "status": "partially_addressed",
    "owner": "unity-worker"
   },
   {
@@ -138,7 +138,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "open",
+   "status": "partially_addressed",
    "owner": "unity-worker"
   },
   {
@@ -147,7 +147,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "open",
+   "status": "partially_addressed",
    "owner": "unity-worker"
   },
   {
@@ -156,7 +156,7 @@
    "mode": "Campaign",
    "phase": "E",
    "severity": "H",
-   "status": "candidate",
+   "status": "fixed_pending_validation",
    "owner": "director"
   },
   {
@@ -165,7 +165,7 @@
    "mode": "Campaign",
    "phase": "E",
    "severity": "H",
-   "status": "open",
+   "status": "partially_addressed",
    "owner": "unity-worker"
   },
   {
@@ -183,7 +183,7 @@
    "mode": "Campaign",
    "phase": "E",
    "severity": "H",
-   "status": "open",
+   "status": "partially_addressed",
    "owner": "unity-worker"
   },
   {
@@ -192,7 +192,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "M",
-   "status": "open",
+   "status": "fixed_pending_validation",
    "owner": "codex"
   },
   {
@@ -210,7 +210,7 @@
    "mode": "Campaign",
    "phase": "B",
    "severity": "M",
-   "status": "open",
+   "status": "fixed_pending_validation",
    "owner": "unity-worker"
   },
   {
@@ -255,7 +255,7 @@
    "mode": "Campaign",
    "phase": "A",
    "severity": "L",
-   "status": "open",
+   "status": "fixed_pending_validation",
    "owner": "unity-worker"
   }
  ],
@@ -263,37 +263,37 @@
   {
    "id": "E1-1",
    "title": "Upgrade feedback visible in the world",
-   "status": "spec (FUN2)",
+   "status": "implemented + merged (runtime captures; human validation pending)",
    "owner": "unity-worker"
   },
   {
    "id": "E1-2",
    "title": "Next goal above the fold",
-   "status": "spec (FUN2)",
+   "status": "implemented + merged (overlap QA D281X-12)",
    "owner": "unity-worker"
   },
   {
    "id": "E1-3",
    "title": "Reward presentation tiers",
-   "status": "data ready (reward_tiers.json)",
+   "status": "implemented + merged (visibility QA D281X-13)",
    "owner": "unity-worker"
   },
   {
    "id": "E1-4",
    "title": "Juno contextual reactions (4 languages, cooldown)",
-   "status": "data ready (juno_reactions.json)",
+   "status": "implemented + merged (portrait + voice in progress)",
    "owner": "unity-worker"
   },
   {
    "id": "A-8",
    "title": "Upgrade SFX pitch by tier, income-tick cooldown",
-   "status": "in progress (audio package)",
+   "status": "merged (audio runtime; listening pending)",
    "owner": "Worker A"
   },
   {
    "id": "AR-12",
-   "title": "Arcade strategy-transfer check (Ore Run, Beacon Drift)",
-   "status": "open",
+   "title": "Arcade battlefield identity: 8 of 15 stages profiled (Convoy / Boss Siege need code)",
+   "status": "4 more stages profiled; Arcade QA re-run after Lead geometry fixes",
    "owner": "arcade worker"
   },
   {
@@ -301,12 +301,28 @@
    "title": "Optional active route interaction",
    "status": "Director queue candidate",
    "owner": "director"
+  },
+  {
+   "id": "FUN3",
+   "title": "Campaign story beats (26, 4 languages, Lead-corrected translations)",
+   "status": "data ready; wiring after the voice package",
+   "owner": "unity-worker"
+  },
+  {
+   "id": "V-1",
+   "title": "Original synthetic voice auditions (306 clips, 7 characters)",
+   "status": "committed; listening + native review pending",
+   "owner": "Director"
   }
  ],
  "gate": [
   {
    "area": "Campaign player journey",
    "status": "REVIEW_REQUIRED"
+  },
+  {
+   "area": "Reward and progression",
+   "status": "PASS_TECHNICAL"
   },
   {
    "area": "Arcade stage diversity",
@@ -317,12 +333,8 @@
    "status": "REVIEW_REQUIRED"
   },
   {
-   "area": "Reward and progression",
-   "status": "REVIEW_REQUIRED"
-  },
-  {
    "area": "Audio and voice",
-   "status": "REVIEW_REQUIRED"
+   "status": "HUMAN_VALIDATION_PENDING"
   }
  ]
 }
