@@ -1517,6 +1517,20 @@
         if ((v[1] === 'Campaign' || v[1] === 'Arcade') && Number(v[0]) < 7) c.className = (c.className ? c.className + ' ' : '') + 'bad';
       });
     });
+    b = $('exp-x-body'); b.replaceChildren();
+    if (!(E.experiments || []).length) emptyRow(b, 5, 'No gameplay experiments recorded yet');
+    (E.experiments || []).forEach(function (x) {
+      var tr = b.insertRow();
+      [[x.id + ' ' + x.title, 'Experiment'], [x.area, 'Area'], [x.evidence, 'Evidence'], [x.status, 'Status'], [x.result, 'Result']].forEach(function (v) {
+        var c = tr.insertCell(); c.setAttribute('data-label', v[1]); c.textContent = v[0] || '—';
+      });
+    });
+    b = $('exp-hq-body'); b.replaceChildren();
+    if (!(E.human_queue || []).length) emptyRow(b, 2, 'Nothing queued for human validation');
+    (E.human_queue || []).forEach(function (h) {
+      var tr = b.insertRow(), c = tr.insertCell(); c.setAttribute('data-label', 'Item'); c.textContent = h.id + ' ' + h.title;
+      c = tr.insertCell(); c.setAttribute('data-label', 'Status'); c.textContent = h.status || '—';
+    });
     b = $('exp-risk-body'); b.replaceChildren();
     if (!(E.risks || []).length) emptyRow(b, 4, 'No risks registered yet');
     (E.risks || []).forEach(function (r) {

@@ -1,9 +1,9 @@
 {
  "source": "[branch]:[path] + boredom_risks.json (D-281A, Codex fun audit, Lead-reviewed)",
- "updated": "2026-12-03 17:15 WIB",
+ "updated": "2026-12-04 03:00",
  "phase": "final",
  "human_validation": "NOT_VALIDATED",
- "note": "FUN7 + FUN8 final provisional (independent Codex verdict: better built, still not yet proven enjoyable). Baselines: FUN1 31.8 / 52.0 / 41.9, FUN2 current build 35.7 / 52.0 / 43.9",
+ "note": "D-282 in progress: scores unchanged until the independent Codex re-assessment (FUN11). FUN7 + FUN8 final provisional (independent Codex verdict: better built, still not yet proven enjoyable). Baselines: FUN1 31.8 / 52.0 / 41.9, FUN2 current build 35.7 / 52.0 / 43.9",
  "overall": {
   "campaign": 43.7,
   "arcade": 54.4,
@@ -111,7 +111,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "open",
+   "status": "candidate (dispatch prototype, flag OFF)",
    "owner": "unity-worker"
   },
   {
@@ -120,7 +120,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "partially_addressed",
+   "status": "candidate (presence2i profile)",
    "owner": "unity-worker"
   },
   {
@@ -129,7 +129,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "candidate",
+   "status": "candidate (presence2i: foreground alone no longer pays)",
    "owner": "director"
   },
   {
@@ -138,7 +138,7 @@
    "mode": "Campaign",
    "phase": "D",
    "severity": "H",
-   "status": "partially_addressed",
+   "status": "root cause found; route-focus sim in progress",
    "owner": "unity-worker"
   },
   {
@@ -174,7 +174,7 @@
    "mode": "Campaign",
    "phase": "B",
    "severity": "H",
-   "status": "candidate",
+   "status": "candidate (presence2i shortens late dwell in sim)",
    "owner": "director"
   },
   {
@@ -403,6 +403,152 @@
   {
    "area": "Replayability",
    "status": "REVIEW_REQUIRED"
+  }
+ ],
+ "experiments": [
+  {
+   "id": "GX282-PRES",
+   "area": "Campaign economy",
+   "title": "Presence x1 / x1.5 / x2 / x2i (GameExperiments profiles)",
+   "evidence": "B sim (60 d, 2 seeds, 6 archetypes)",
+   "status": "IMPLEMENTED, merged, OFF in production",
+   "result": "x2 present-active s100 40.3 d vs 50.9 d; offline share 68 to 59 %; foreground-only x2 gives idle-open 9.1 % of income vs 1.6 % gated: recommend presence2i"
+  },
+  {
+   "id": "GX282-SELECT",
+   "area": "Campaign dev",
+   "title": "Experiment selector: Baseline / Presence / Active / Combined with disposable saves",
+   "evidence": "C editor QA",
+   "status": "IMPLEMENTED, merged",
+   "result": "Development builds only; release resolves to the production save (row D282P-5)"
+  },
+  {
+   "id": "GX282-ACTIVE",
+   "area": "Campaign gameplay",
+   "title": "Dispatch window: Rush (turbo, objective progress) vs Bulk (cargo bonus toward a named upgrade)",
+   "evidence": "C runtime captures + 33 QA rows",
+   "status": "IMPLEMENTED, merged, flag OFF",
+   "result": "Interaction-gated, relative cap, Rush / Bulk value 1.15 (s2) and 1.00 (late); ignore has no effect; human fun NOT_VALIDATED"
+  },
+  {
+   "id": "GX282-BR04",
+   "area": "Campaign progression",
+   "title": "Upgrade trade-offs: route focus Swift +8 % vs Haul +8 % (isolated sim)",
+   "evidence": "B sim (5 archetypes, 2 seeds, 30-90 d)",
+   "status": "IMPLEMENTED (sim), route focus REJECTED",
+   "result": "Route focus fails the 8 % guardrail in 18/40 cells; at the trip floor Swift == Haul. Best buy per coin is the cheapest only 1.7-23.5 % of the time: value is hidden, not dominant"
+  },
+  {
+   "id": "GX282-SESSION",
+   "area": "Campaign journey",
+   "title": "Session windows 2 / 5 / 15 / 30 / 60 min",
+   "evidence": "A forecast + B proxy",
+   "status": "IMPLEMENTED (forecast)",
+   "result": "Repetitive upgrade / delivery loop remains in every window without the active candidates"
+  },
+  {
+   "id": "GX282-WORLD",
+   "area": "Campaign visuals",
+   "title": "Milestone planet development (early / mid / developed)",
+   "evidence": "C runtime captures + QA rows",
+   "status": "IMPLEMENTED, merged, flag OFF",
+   "result": "4 tiers: bare / satellite / satellites + shuttle / station ring hub; 0 B per frame; tier 1 vs 2 subtle"
+  },
+  {
+   "id": "GX282-JUNO",
+   "area": "Character",
+   "title": "Juno major moments (6 max, once each, skippable)",
+   "evidence": "C runtime captures + QA rows",
+   "status": "IMPLEMENTED, merged, flag OFF",
+   "result": "5 of 6 major moments active; once each, skippable, never on upgrades or deliveries"
+  },
+  {
+   "id": "GX282-ARC",
+   "area": "Arcade",
+   "title": "Similar pairs, Hard diagnosis, readability, layout captures",
+   "evidence": "B bots + AQ rows",
+   "status": "IN_PROGRESS (AQ 284/284; PP / iso / captures running)",
+   "result": "Hard failures are strategy requirements, not balance defects (counter wins 3/3); similar pairs now have different best turrets; PHASE cards on every boss"
+  },
+  {
+   "id": "GX282-NARR",
+   "area": "Narrative",
+   "title": "Saga I emotional arc, Veyra escalation, dialogue and Campaign beat candidates",
+   "evidence": "A design",
+   "status": "CANDIDATE (canon HOLD)",
+   "result": "Diagnosis: one briefing template, Veyra repeats her thesis, victory lines restate results"
+  },
+  {
+   "id": "CODEX-F9",
+   "area": "Codex finding",
+   "title": "Star 3 can turn an active session into waiting",
+   "evidence": "B sim",
+   "status": "OPEN",
+   "result": "Dispatch does not remove the Lv 25 gate; presence2i shortens it for active players"
+  },
+  {
+   "id": "CODEX-F9b",
+   "area": "Codex finding",
+   "title": "Campaign rewards presence more than interaction",
+   "evidence": "B sim",
+   "status": "ADDRESSED IN CANDIDATE",
+   "result": "presence2i pays only within 10 s of input"
+  },
+  {
+   "id": "GX282-INSIGHT",
+   "area": "Campaign progression",
+   "title": "Upgrade value insight: '+X CR/s for Y CR' and one BEST VALUE tag",
+   "evidence": "C runtime captures + 10 QA rows",
+   "status": "IMPLEMENTED, merged, flag OFF",
+   "result": "Presentation only; UI and sim share one formula (row D282I-1)"
+  },
+  {
+   "id": "GX282-AUDIO",
+   "area": "Audio",
+   "title": "Voice blips, no-repeat SFX variants, coverage ledger, native review pack",
+   "evidence": "C QA rows",
+   "status": "IMPLEMENTED, merged (blips flag OFF)",
+   "result": "Same-clip repeats 979 to 0 per 3000 draws; one 72 s music loop (variety gap)"
+  },
+  {
+   "id": "GX283-VOICE",
+   "area": "Voice",
+   "title": "Voice Acting V2: root cause, Voice Bible V2, 12-emotion matrix, backend comparison, staged audition",
+   "evidence": "B objective proxies; D human = REJECTED (D-280 set)",
+   "status": "IN_PROGRESS",
+   "result": "D-280 voices HUMAN_REJECTED (VQI 16/100): eSpeak references, emotion = speed only, -18 LUFS flattening, Veyra cast at 142-155 Hz"
+  }
+ ],
+ "human_queue": [
+  {
+   "id": "HQ-1",
+   "title": "Comparison playtest: Baseline vs Presence vs Active vs Combined profiles (dev APK)",
+   "status": "waiting for experimental APK + ADB GO"
+  },
+  {
+   "id": "HQ-2",
+   "title": "Does the dispatch Rush / Bulk choice feel like a real decision?",
+   "status": "pending"
+  },
+  {
+   "id": "HQ-3",
+   "title": "Listening pass on Voice Acting V2 Stage-1 auditions (Veyra, Juno)",
+   "status": "pending (review page in preparation)"
+  },
+  {
+   "id": "HQ-4",
+   "title": "Arcade Hard and similar-pair perception",
+   "status": "pending"
+  },
+  {
+   "id": "HQ-5",
+   "title": "Native ja / zh review",
+   "status": "pending"
+  },
+  {
+   "id": "HQ-6",
+   "title": "Does the upgrade value insight help choose, or add clutter?",
+   "status": "pending"
   }
  ]
 }
