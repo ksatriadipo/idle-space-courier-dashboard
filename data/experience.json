@@ -1,9 +1,9 @@
 {
  "source": "[branch]:[path] + boredom_risks.json (D-281A, Codex fun audit, Lead-reviewed)",
- "updated": "2026-12-04 06:20",
+ "updated": "2026-12-05 04:45",
  "phase": "d283",
  "human_validation": "NOT_VALIDATED",
- "note": "FUN13 (D-283): shipped baseline with all flags OFF unchanged at 43.7 / 54.4 / 49.05; Combined candidate profile 48.3 / 54.4 / 51.35 (provisional AI assessment, NOT_VALIDATED). Codex: dispatch may be too rare to matter; insight is guidance, not a trade-off; presence2i is a speed-up. Baselines: FUN1 31.8 / 52.0 / 41.9",
+ "note": "D-285 final closure: shipped baseline 43.7 / 54.4 / 49.05 (unchanged; dispatch flag-OFF), Combined candidate 48.3 / 54.4 / 51.35; Codex FUN17 with Lead counter-review; enjoyment NOT_VALIDATED. Baselines: FUN1 31.8 / 52.0 / 41.9",
  "overall": {
   "campaign": 43.7,
   "arcade": 54.4,
@@ -428,7 +428,7 @@
    "title": "Dispatch window: Rush (turbo, objective progress) vs Bulk (cargo bonus toward a named upgrade)",
    "evidence": "C runtime captures + 33 QA rows",
    "status": "IMPLEMENTED, merged, flag OFF",
-   "result": "Interaction-gated, relative cap, Rush / Bulk value 1.15 (s2) and 1.00 (late); ignore has no effect; human fun NOT_VALIDATED"
+   "result": "D-284 FUN15: contextual cadence (first offer at 30 s, event-triggered, at least 90 s apart, at most 4 per hour; idle = 0); flag OFF; human fun NOT_VALIDATED"
   },
   {
    "id": "GX282-BR04",
@@ -515,8 +515,8 @@
    "area": "Voice",
    "title": "Voice Acting V2: root cause, Voice Bible V2, 12-emotion matrix, backend comparison, staged audition",
    "evidence": "B objective proxies + Codex FUN14 review; D human pending",
-   "status": "Stage 1 IMPLEMENTED (auditions), HUMAN_VALIDATION_PENDING",
-   "result": "CosyVoice 2 (Apache-2.0) + fixed GPT-SoVITS; 144 Veyra/Juno en+ja clips; provisional picks Veyra C 232 Hz, Juno B 236 Hz; 11 hard-rejected (Veyra A male range); review.html with listening order"
+   "status": "DEFERRED_POST_LAUNCH (D-284)",
+   "result": "Launch is text-only; R&D archived in archive/voice-v1 with a handoff"
   },
   {
    "id": "GX283-LOC",
@@ -565,6 +565,58 @@
    "id": "HQ-6",
    "title": "Does the upgrade value insight help choose, or add clutter?",
    "status": "pending"
+  }
+ ],
+ "closure": [
+  {
+   "metric": "A. Formal launch completion",
+   "value": "445 / 550 DONE (80.9 %)",
+   "note": "Denominator unchanged. No row reached DONE tonight: every remaining DoD needs human, device, Director or external action"
+  },
+  {
+   "metric": "B. Eligible implementation (class A)",
+   "value": "12 / 12 implementation work done",
+   "note": "Residuals are visual / device acceptance or HOLD parts only (QD-02 exemptions, TEC-075 device, GAP-QA-EDGE GP rows)"
+  },
+  {
+   "metric": "Integration gates (class B)",
+   "value": "2 / 11 technically closed",
+   "note": "Music + SFX done (listening pending); 9 milestone gates depend on human / Director rows"
+  },
+  {
+   "metric": "Integrated candidate",
+   "value": "[branch]",
+   "note": "Full suite 3487 / 3487, ReleaseConfig PASS, fingerprint unchanged; Codex cross-review: no findings"
+  },
+  {
+   "metric": "Dev APK",
+   "value": "D285-FINAL-DEV-CANDIDATE [commit], 63.4 MB",
+   "note": "Debug-signed; no voice / model content; D0 / S1b2 / D279 / D281r3 / D283x unchanged; ADB HOLD"
+  },
+  {
+   "metric": "Human / device validation pending",
+   "value": "41 rows in 8 sessions (T1-T8, about 4 h)",
+   "note": "One consolidated test plan; nothing claimed PASS"
+  },
+  {
+   "metric": "External release actions",
+   "value": "9 rows HOLD",
+   "note": "Signing, AAB, Play Console, accounts, package rename (TEC-084-B)"
+  },
+  {
+   "metric": "Genuine Director decisions",
+   "value": "8 distinct (from 30 rows) + 2 supersede confirmations",
+   "note": "GP runtime, schema 5, LP-0 re-scope, reward skins, GL-14/15 economy, MSAA look, build automation mode, Command Center re-scope"
+  },
+  {
+   "metric": "Game Experience Index (AI, NOT_VALIDATED)",
+   "value": "baseline 49.05 / candidate 51.35",
+   "note": "Codex FUN17 + Lead counter-review: shipped default unchanged (dispatch is flag-OFF); target 80"
+  },
+  {
+   "metric": "Ownership tonight",
+   "value": "Claude: integration, Unity, QA, builds; Codex: 8 work packages",
+   "note": "Codex: Arcade id / ja / zh 898 keys, Arcade audio, QD-06 USS, test plan, SYS-013, feature graphic, Play readiness, cross-reviews"
   }
  ]
 }

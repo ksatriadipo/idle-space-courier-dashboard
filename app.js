@@ -1525,6 +1525,14 @@
         var c = tr.insertCell(); c.setAttribute('data-label', v[1]); c.textContent = v[0] || '—';
       });
     });
+    b = $('exp-cl-body'); b.replaceChildren();
+    if (!(E.closure || []).length) emptyRow(b, 3, 'No closure checkpoint recorded yet');
+    (E.closure || []).forEach(function (x) {
+      var tr = b.insertRow();
+      [[x.metric, 'Metric'], [x.value, 'Value'], [x.note, 'Note']].forEach(function (v) {
+        var c = tr.insertCell(); c.setAttribute('data-label', v[1]); c.textContent = v[0] || '—';
+      });
+    });
     b = $('exp-hq-body'); b.replaceChildren();
     if (!(E.human_queue || []).length) emptyRow(b, 2, 'Nothing queued for human validation');
     (E.human_queue || []).forEach(function (h) {
