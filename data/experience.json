@@ -634,41 +634,41 @@
    "id": "RD-01",
    "screen": "Main Menu",
    "brief": "ISSUED",
-   "design": "DESIGN_READY",
+   "design": "REVISION_1_READY",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "DIRECTOR_REVIEW",
-   "note": "Static composition ready (hero rocket, one CTA, layered sky); Continue transition storyboard pending (2 Codex passes rejected)"
+   "human": "APPROVED_WITH_CHANGES",
+   "note": "B1 revision: Lead motion reference video (entrance, idle loop, 1.5 s transition); Codex HTML motion rejected 3x"
   },
   {
    "id": "RD-02",
    "screen": "Collection Album",
    "brief": "ISSUED",
-   "design": "DESIGN_READY",
+   "design": "REVISION_1_READY",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "DIRECTOR_REVIEW",
-   "note": "Pass 3: object-first hub (4 vignettes), shelf, pedestal detail; Lead-reviewed, awaiting Director"
+   "human": "APPROVED_WITH_CHANGES",
+   "note": "B1 revision: rocket turntable on the pedestal (24-frame Unity turntable)"
   },
   {
    "id": "RD-03",
    "screen": "Home Station",
    "brief": "ISSUED",
-   "design": "DESIGN_READY",
+   "design": "REVISION_1_READY",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "DIRECTOR_REVIEW",
-   "note": "Pass 3: full-bleed diorama, in-world slot markers, decoration tray; Lead-reviewed, awaiting Director"
+   "human": "APPROVED_WITH_CHANGES",
+   "note": "B1 revision: gallery of all 8 catalog decorations, station visible, SVG state badges"
   },
   {
    "id": "RD-04",
    "screen": "Workshop",
    "brief": "ISSUED",
-   "design": "NOT_STARTED",
+   "design": "DESIGN_READY",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "NOT_REVIEWED",
-   "note": "Hangar studio"
+   "human": "DIRECTOR_REVIEW",
+   "note": "Cradle stage, on-rocket ghost slots, part silhouettes, r01-r10 switcher, looks tray, completion frame"
   },
   {
    "id": "RD-05",
@@ -694,11 +694,11 @@
    "id": "RD-07",
    "screen": "Campaign HUD",
    "brief": "ISSUED",
-   "design": "NOT_STARTED",
+   "design": "FIRST_LOOK",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "NOT_REVIEWED",
-   "note": ""
+   "human": "DIRECTOR_REVIEW",
+   "note": "Compact chips, one primary action, coin glyph, planet bottom sheet, ~19 % coverage; world layer still sparse"
   },
   {
    "id": "RD-08",
@@ -714,11 +714,11 @@
    "id": "RD-A",
    "screen": "Audio reconstruction",
    "brief": "ISSUED",
-   "design": "CANDIDATES_READY",
-   "implementation": "NOT_STARTED",
+   "design": "DIRECTION_CHOSEN",
+   "implementation": "IN_PROGRESS",
    "fidelity": "n/a",
-   "human": "LISTENING_PENDING",
-   "note": "5 root causes proven (2-5 kHz FM bell pings, detune/vibrato warble, double-lossy + ADPCM, import normalise, pitch jitter); 3 music + 14 SFX candidates; [branch] 03669667"
+   "human": "APPROVED_WITH_CHANGES",
+   "note": "Pipeline fixes merged ([commit]; no ADPCM, Normalize off, jitter <= 1 %, launch rate limit); integration 3314/3314 gameplay after a one-off [workstream] GC flake; wiring of music B + new SFX in progress"
   },
   {
    "id": "RD-L",
@@ -739,6 +739,16 @@
    "fidelity": "n/a",
    "human": "n/a",
    "note": "Waiting for the Director's 9 screenshots"
+  },
+  {
+   "id": "RD-P",
+   "screen": "Mid-poly pilot (r01 + Cinder)",
+   "brief": "ISSUED",
+   "design": "PILOT_DONE",
+   "implementation": "NOT_STARTED",
+   "fidelity": "n/a",
+   "human": "DIRECTOR_REVIEW",
+   "note": "Recommend B2 showcase LOD for rockets in close-ups only; planets need colour-rule retune; reject A"
   }
  ]
 }
