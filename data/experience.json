@@ -624,46 +624,46 @@
    "id": "RD-00",
    "screen": "Design system",
    "brief": "ISSUED",
-   "design": "IN_REVIEW",
+   "design": "DESIGN_READY",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
    "human": "NOT_REVIEWED",
-   "note": "Codex pass 1 tokens accepted as foundation; specimen to be fixed in pass 2"
+   "note": "Tokens + specimen (Fredoka/Nunito, states) Lead-accepted pass 2/3"
   },
   {
    "id": "RD-01",
    "screen": "Main Menu",
    "brief": "ISSUED",
-   "design": "REJECTED_BY_LEAD",
+   "design": "DESIGN_READY",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "NOT_REVIEWED",
-   "note": "Pass 1 reused the old capture; pass 2 waits for the isolated asset pack"
+   "human": "DIRECTOR_REVIEW",
+   "note": "Static composition ready (hero rocket, one CTA, layered sky); Continue transition storyboard pending (2 Codex passes rejected)"
   },
   {
    "id": "RD-02",
    "screen": "Collection Album",
    "brief": "ISSUED",
-   "design": "NOT_STARTED",
+   "design": "DESIGN_READY",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "NOT_REVIEWED",
-   "note": "Museum, object first"
+   "human": "DIRECTOR_REVIEW",
+   "note": "Pass 3: object-first hub (4 vignettes), shelf, pedestal detail; Lead-reviewed, awaiting Director"
   },
   {
    "id": "RD-03",
    "screen": "Home Station",
    "brief": "ISSUED",
-   "design": "NOT_STARTED",
+   "design": "DESIGN_READY",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "NOT_REVIEWED",
-   "note": "Living diorama"
+   "human": "DIRECTOR_REVIEW",
+   "note": "Pass 3: full-bleed diorama, in-world slot markers, decoration tray; Lead-reviewed, awaiting Director"
   },
   {
    "id": "RD-04",
    "screen": "Workshop",
-   "brief": "NOT_ISSUED",
+   "brief": "ISSUED",
    "design": "NOT_STARTED",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
@@ -673,7 +673,7 @@
   {
    "id": "RD-05",
    "screen": "Sector Map",
-   "brief": "NOT_ISSUED",
+   "brief": "ISSUED",
    "design": "NOT_STARTED",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
@@ -683,7 +683,7 @@
   {
    "id": "RD-06",
    "screen": "Galaxy Map",
-   "brief": "NOT_ISSUED",
+   "brief": "ISSUED",
    "design": "NOT_STARTED",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
@@ -693,7 +693,7 @@
   {
    "id": "RD-07",
    "screen": "Campaign HUD",
-   "brief": "NOT_ISSUED",
+   "brief": "ISSUED",
    "design": "NOT_STARTED",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
@@ -714,21 +714,21 @@
    "id": "RD-A",
    "screen": "Audio reconstruction",
    "brief": "ISSUED",
-   "design": "IN_PROGRESS",
+   "design": "CANDIDATES_READY",
    "implementation": "NOT_STARTED",
    "fidelity": "n/a",
-   "human": "NOT_REVIEWED",
-   "note": "Diagnosis + 3 music candidates for listening"
+   "human": "LISTENING_PENDING",
+   "note": "5 root causes proven (2-5 kHz FM bell pings, detune/vibrato warble, double-lossy + ADPCM, import normalise, pitch jitter); 3 music + 14 SFX candidates; [branch] 03669667"
   },
   {
    "id": "RD-L",
    "screen": "Localisation (English purity, CJK)",
    "brief": "ISSUED",
    "design": "ROOT_CAUSE_FOUND",
-   "implementation": "NOT_STARTED",
+   "implementation": "IMPLEMENTED",
    "fidelity": "n/a",
    "human": "NOT_REVIEWED",
-   "note": "Dialogue follows a separate stored subtitle pref; CJK fonts in progress"
+   "note": "LOC-R merged [branch] [commit]: dialogue language auto follows interface + one-time migration + Hangar header via Loc; D286L 7/7, gameplay 3299/3299. CJK Noto merged [commit]. Device check pending"
   },
   {
    "id": "RD-N",
