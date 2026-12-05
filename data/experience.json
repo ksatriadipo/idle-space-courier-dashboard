@@ -618,5 +618,127 @@
    "value": "Claude: integration, Unity, QA, builds; Codex: 8 work packages",
    "note": "Codex: Arcade id / ja / zh 898 keys, Arcade audio, QD-06 USS, test plan, SYS-013, feature graphic, Play readiness, cross-reviews"
   }
+ ],
+ "redesign": [
+  {
+   "id": "RD-00",
+   "screen": "Design system",
+   "brief": "ISSUED",
+   "design": "IN_REVIEW",
+   "implementation": "NOT_STARTED",
+   "fidelity": "NOT_RUN",
+   "human": "NOT_REVIEWED",
+   "note": "Codex pass 1 tokens accepted as foundation; specimen to be fixed in pass 2"
+  },
+  {
+   "id": "RD-01",
+   "screen": "Main Menu",
+   "brief": "ISSUED",
+   "design": "REJECTED_BY_LEAD",
+   "implementation": "NOT_STARTED",
+   "fidelity": "NOT_RUN",
+   "human": "NOT_REVIEWED",
+   "note": "Pass 1 reused the old capture; pass 2 waits for the isolated asset pack"
+  },
+  {
+   "id": "RD-02",
+   "screen": "Collection Album",
+   "brief": "ISSUED",
+   "design": "NOT_STARTED",
+   "implementation": "NOT_STARTED",
+   "fidelity": "NOT_RUN",
+   "human": "NOT_REVIEWED",
+   "note": "Museum, object first"
+  },
+  {
+   "id": "RD-03",
+   "screen": "Home Station",
+   "brief": "ISSUED",
+   "design": "NOT_STARTED",
+   "implementation": "NOT_STARTED",
+   "fidelity": "NOT_RUN",
+   "human": "NOT_REVIEWED",
+   "note": "Living diorama"
+  },
+  {
+   "id": "RD-04",
+   "screen": "Workshop",
+   "brief": "NOT_ISSUED",
+   "design": "NOT_STARTED",
+   "implementation": "NOT_STARTED",
+   "fidelity": "NOT_RUN",
+   "human": "NOT_REVIEWED",
+   "note": "Hangar studio"
+  },
+  {
+   "id": "RD-05",
+   "screen": "Sector Map",
+   "brief": "NOT_ISSUED",
+   "design": "NOT_STARTED",
+   "implementation": "NOT_STARTED",
+   "fidelity": "NOT_RUN",
+   "human": "NOT_REVIEWED",
+   "note": "Interactive spatial pan / zoom"
+  },
+  {
+   "id": "RD-06",
+   "screen": "Galaxy Map",
+   "brief": "NOT_ISSUED",
+   "design": "NOT_STARTED",
+   "implementation": "NOT_STARTED",
+   "fidelity": "NOT_RUN",
+   "human": "NOT_REVIEWED",
+   "note": "Overview > zone > sector > travel; 10 zones / 100 sectors"
+  },
+  {
+   "id": "RD-07",
+   "screen": "Campaign HUD",
+   "brief": "NOT_ISSUED",
+   "design": "NOT_STARTED",
+   "implementation": "NOT_STARTED",
+   "fidelity": "NOT_RUN",
+   "human": "NOT_REVIEWED",
+   "note": ""
+  },
+  {
+   "id": "RD-08",
+   "screen": "Remaining screens",
+   "brief": "NOT_ISSUED",
+   "design": "NOT_STARTED",
+   "implementation": "NOT_STARTED",
+   "fidelity": "NOT_RUN",
+   "human": "NOT_REVIEWED",
+   "note": "Settings, credits, reward, dialogs"
+  },
+  {
+   "id": "RD-A",
+   "screen": "Audio reconstruction",
+   "brief": "ISSUED",
+   "design": "IN_PROGRESS",
+   "implementation": "NOT_STARTED",
+   "fidelity": "n/a",
+   "human": "NOT_REVIEWED",
+   "note": "Diagnosis + 3 music candidates for listening"
+  },
+  {
+   "id": "RD-L",
+   "screen": "Localisation (English purity, CJK)",
+   "brief": "ISSUED",
+   "design": "ROOT_CAUSE_FOUND",
+   "implementation": "NOT_STARTED",
+   "fidelity": "n/a",
+   "human": "NOT_REVIEWED",
+   "note": "Dialogue follows a separate stored subtitle pref; CJK fonts in progress"
+  },
+  {
+   "id": "RD-N",
+   "screen": "NullReferenceException (dev console)",
+   "brief": "n/a",
+   "design": "NEEDS_SCREENSHOTS",
+   "implementation": "NOT_STARTED",
+   "fidelity": "n/a",
+   "human": "n/a",
+   "note": "Waiting for the Director's 9 screenshots"
+  }
  ]
 }

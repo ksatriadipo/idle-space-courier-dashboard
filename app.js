@@ -1533,6 +1533,14 @@
         var c = tr.insertCell(); c.setAttribute('data-label', v[1]); c.textContent = v[0] || '—';
       });
     });
+    b = $('exp-rd-body'); b.replaceChildren();
+    if (!(E.redesign || []).length) emptyRow(b, 7, 'No redesign rows recorded yet');
+    (E.redesign || []).forEach(function (x) {
+      var tr = b.insertRow();
+      [[x.id + ' ' + x.screen, 'Screen'], [x.brief, 'Brief'], [x.design, 'Design'], [x.implementation, 'Implementation'], [x.fidelity, 'Fidelity'], [x.human, 'Human'], [x.note, 'Note']].forEach(function (v) {
+        var c = tr.insertCell(); c.setAttribute('data-label', v[1]); c.textContent = v[0] || '—';
+      });
+    });
     b = $('exp-hq-body'); b.replaceChildren();
     if (!(E.human_queue || []).length) emptyRow(b, 2, 'Nothing queued for human validation');
     (E.human_queue || []).forEach(function (h) {

@@ -11,8 +11,8 @@
   "spec_accepted": "Specification / decision accepted",
   "technical_accepted": "Technical acceptance"
  },
- "built_at": "2026-12-04T22:59:38Z",
- "changelog_seq": 9519,
+ "built_at": "2026-12-05T05:35:11Z",
+ "changelog_seq": 9522,
  "decision": "D-083; public-data policy D-087; dashboard-first D-133",
  "decision_log": {
   "newest": "D-285",
@@ -45,7 +45,7 @@
    ],
    "name": "daily_metrics.csv",
    "rows": 18,
-   "sha256": "9ffca592764c862cbc055b71b72db31eba8d59c0dcaa6fe3e0523c6feabbd018"
+   "sha256": "a7aabc71a655f6b97f4d3c4f7eb8921f6d34842c0176188bfaf79b69fc2f9528"
   },
   {
    "columns": [
@@ -63,12 +63,12 @@
    ],
    "name": "decisions.csv",
    "rows": 266,
-   "sha256": "90b173a99bba6dc4d893344d832451c3d052db88c20fde958e67922129fb189e"
+   "sha256": "32aa0009d0bc33f7a22f69c5656e1c6828e2391a66e2fd88dbcc97a4aff3cc96"
   },
   {
    "name": "experience.json",
-   "rows": 621,
-   "sha256": "d5e6c37183b164e956eb32666b3e1796a675b9b97cbd3f0a0875b4b79f6fc202"
+   "rows": 743,
+   "sha256": "d8deed3f38dbdb15130b8536e6494d7e87510d988572b3dece3317d5938000aa"
   },
   {
    "columns": [
@@ -84,7 +84,7 @@
    ],
    "name": "git_sync.csv",
    "rows": 1,
-   "sha256": "636ce0679aa230a5d75467f62fa1810dd0ae9e3a9fb33f66f8a0b1bb9c1f3a72"
+   "sha256": "98c173a8490d95fdace1aa80570aa212b476a75a784526221e7ec6aa0306ae2b"
   },
   {
    "columns": [
@@ -96,8 +96,8 @@
     "snapshot_id"
    ],
    "name": "runs.csv",
-   "rows": 364,
-   "sha256": "711628e9ca4b4036884e6a9572fc709ca66182f443426a6f68067b09248603aa"
+   "rows": 365,
+   "sha256": "4578864f4e746ad8f0accc7ccd23aaa905d08c00e6e150f7148ccef20b7a831a"
   },
   {
    "columns": [
@@ -109,7 +109,7 @@
    ],
    "name": "schedule.csv",
    "rows": 120,
-   "sha256": "9bfcf91688c026a0580399890d2a48743685ec2d00abc7babc0d039a18f88aaf"
+   "sha256": "95dacf51c516511504800a7ecdff62c9c2b3c7c6b675c8d3a42d1e08439f5f98"
   },
   {
    "columns": [
@@ -144,7 +144,7 @@
    ],
    "name": "tasks.csv",
    "rows": 754,
-   "sha256": "884b671d4f1f42043dc7643269755f7d1e5e54ae1b812afe6e51340a7d1ccdc2"
+   "sha256": "39d0302c6c4636b63a865a8ba75fbe67c0e9fb5ccbdce3dd971f9ead8e052a59"
   },
   {
    "columns": [
@@ -161,7 +161,7 @@
    ],
    "name": "workers.csv",
    "rows": 3,
-   "sha256": "bdbf7410ee55db0496e409889e00184da3a03a0ef794d4bc7fa6aa130b83cd83"
+   "sha256": "c28e66d737892da721a15487f5f04c5ac5b4117e0503d3f8501b8f96ddf91742"
   }
  ],
  "forecast": {
@@ -270,12 +270,12 @@
    "snapshot_id"
   ]
  },
- "snapshot": "2026-12-05T05:58:20",
+ "snapshot": "2026-12-05T12:33:39",
  "snapshot_basis": "latest entry of the tracker changelog (local time); not the build time",
- "snapshot_id": "faea2a2-20261204T225938Z",
- "snapshot_utc": "2026-12-04T22:58:20Z",
- "source_commit": "faea2a2",
- "source_commit_time": "2026-12-05T05:59:36+07:00",
+ "snapshot_id": "d525eea-20261205T053511Z",
+ "snapshot_utc": "2026-12-05T05:33:39Z",
+ "source_commit": "d525eea",
+ "source_commit_time": "2026-12-05T12:35:08+07:00",
  "stale_after_hours": 6,
  "title": "ISC 2.0 Project Execution Dashboard",
  "worker_commits": [

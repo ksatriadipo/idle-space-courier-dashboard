@@ -1,4 +1,4 @@
 worker,state,current_task,next_tasks,blocker,needs_director,branch,commit,updated_at,snapshot_id
-Worker A,IDLE,,GX282-ACTIVE,,no,[branch],2a68a3c,2026-12-04T20:17:58Z,faea2a2-20261204T225938Z
-Worker B,IDLE,,GX282-JUNO,,no,[branch],2a68a3c,2026-12-04T22:10:31Z,faea2a2-20261204T225938Z
-Worker C,IDLE,,GX282-APK,,no,[branch],2a68a3c,2026-12-04T21:12:30Z,faea2a2-20261204T225938Z
+Worker A,IDLE,,GX282-ACTIVE,,no,[branch],2a68a3c,2026-12-04T20:17:58Z,d525eea-20261205T053511Z
+Worker B,IDLE,,GX282-JUNO,,no,[branch],2a68a3c,2026-12-04T22:10:31Z,d525eea-20261205T053511Z
+Worker C,IDLE,,GX282-APK,,no,[branch],2a68a3c,2026-12-04T21:12:30Z,d525eea-20261205T053511Z
