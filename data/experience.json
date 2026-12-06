@@ -624,81 +624,81 @@
    "id": "RD-00",
    "screen": "Design system",
    "brief": "ISSUED",
-   "design": "DESIGN_READY",
-   "implementation": "NOT_STARTED",
-   "fidelity": "NOT_RUN",
-   "human": "NOT_REVIEWED",
-   "note": "Tokens + specimen (Fredoka/Nunito, states) Lead-accepted pass 2/3"
+   "design": "FROZEN",
+   "implementation": "IMPLEMENTED",
+   "fidelity": "LEAD_CHECKED",
+   "human": "HUMAN_ACCEPTED",
+   "note": "C0 merged [commit]: tokens + aliases, shared components, VectorImage icons; integration 3610/3610"
   },
   {
    "id": "RD-01",
    "screen": "Main Menu",
    "brief": "ISSUED",
-   "design": "REVISION_1_READY",
-   "implementation": "NOT_STARTED",
-   "fidelity": "NOT_RUN",
-   "human": "APPROVED_WITH_CHANGES",
-   "note": "B1 revision: Lead motion reference video (entrance, idle loop, 1.5 s transition); Codex HTML motion rejected 3x"
+   "design": "FROZEN",
+   "implementation": "IMPLEMENTED",
+   "fidelity": "LEAD_CHECKED",
+   "human": "HUMAN_ACCEPTED",
+   "note": "C1 merged [commit]: composition from pass 5, motion transcribed from the Lead builder, 1.5 s hand-off; integration 3660/3660; device check of the real hand-off pending"
   },
   {
    "id": "RD-02",
    "screen": "Collection Album",
    "brief": "ISSUED",
-   "design": "REVISION_1_READY",
-   "implementation": "NOT_STARTED",
-   "fidelity": "NOT_RUN",
-   "human": "APPROVED_WITH_CHANGES",
-   "note": "B1 revision: rocket turntable on the pedestal (24-frame Unity turntable)"
+   "design": "FROZEN",
+   "implementation": "IMPLEMENTED",
+   "fidelity": "PASS_WITH_MINORS",
+   "human": "HUMAN_ACCEPTED",
+   "note": "C2 merged [commit]; Codex fidelity FAIL adjudicated by Lead to PASS with 2 minors (pedestal, pill button) in progress"
   },
   {
    "id": "RD-03",
    "screen": "Home Station",
    "brief": "ISSUED",
-   "design": "REVISION_1_READY",
-   "implementation": "NOT_STARTED",
-   "fidelity": "NOT_RUN",
-   "human": "APPROVED_WITH_CHANGES",
-   "note": "B1 revision: gallery of all 8 catalog decorations, station visible, SVG state badges"
+   "design": "FROZEN",
+   "implementation": "IMPLEMENTED",
+   "fidelity": "LEAD_CHECKED",
+   "human": "HUMAN_ACCEPTED",
+   "note": "C3 merged [commit]: full-bleed diorama, markers, 8-item gallery; minor: warmer key light; integration 3651/3651"
   },
   {
    "id": "RD-04",
    "screen": "Workshop",
    "brief": "ISSUED",
-   "design": "DESIGN_READY",
-   "implementation": "NOT_STARTED",
+   "design": "FROZEN",
+   "implementation": "IN_PROGRESS",
    "fidelity": "NOT_RUN",
-   "human": "DIRECTOR_REVIEW",
-   "note": "Cradle stage, on-rocket ghost slots, part silhouettes, r01-r10 switcher, looks tray, completion frame"
+   "human": "HUMAN_ACCEPTED",
+   "note": "C4 Workshop / Hangar in progress"
   },
   {
    "id": "RD-05",
    "screen": "Sector Map",
    "brief": "ISSUED",
-   "design": "NOT_STARTED",
+   "design": "DIRECTOR_REVIEW",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
    "human": "NOT_REVIEWED",
-   "note": "Interactive spatial pan / zoom"
+   "note": "Maps designed (galaxy islands, zone route, sector map); awaiting Director"
   },
   {
    "id": "RD-06",
    "screen": "Galaxy Map",
    "brief": "ISSUED",
-   "design": "NOT_STARTED",
+   "design": "DIRECTOR_REVIEW",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
    "human": "NOT_REVIEWED",
-   "note": "Overview > zone > sector > travel; 10 zones / 100 sectors"
+   "note": "See RD-05"
   },
   {
    "id": "RD-07",
    "screen": "Campaign HUD",
    "brief": "ISSUED",
-   "design": "FIRST_LOOK",
-   "implementation": "NOT_STARTED",
+   "design": "FROZEN",
+   "implementation": "IN_PROGRESS",
    "fidelity": "NOT_RUN",
-   "human": "DIRECTOR_REVIEW",
-   "note": "Compact chips, one primary action, coin glyph, planet bottom sheet, ~19 % coverage; world layer still sparse"
+   "human": "HUMAN_ACCEPTED",
+   "note": "C5 Campaign HUD in progress"
   },
   {
    "id": "RD-08",
@@ -717,8 +717,8 @@
    "design": "DIRECTION_CHOSEN",
    "implementation": "IN_PROGRESS",
    "fidelity": "n/a",
-   "human": "APPROVED_WITH_CHANGES",
-   "note": "Pipeline fixes merged ([commit]; no ADPCM, Normalize off, jitter <= 1 %, launch rate limit); integration 3314/3314 gameplay after a one-off [workstream] GC flake; wiring of music B + new SFX in progress"
+   "human": "HUMAN_ACCEPTED",
+   "note": "D-286R-B5: Quiet Nebula only (Relay / Long Haul rejected); SFX verdict wired; rotation change pending"
   },
   {
    "id": "RD-L",
@@ -744,11 +744,11 @@
    "id": "RD-P",
    "screen": "Mid-poly pilot (r01 + Cinder)",
    "brief": "ISSUED",
-   "design": "PILOT_DONE",
+   "design": "DECIDED",
    "implementation": "NOT_STARTED",
    "fidelity": "n/a",
-   "human": "DIRECTOR_REVIEW",
-   "note": "Recommend B2 showcase LOD for rockets in close-ups only; planets need colour-rule retune; reject A"
+   "human": "HUMAN_ACCEPTED",
+   "note": "D-286R-B4: B2 showcase LOD for rockets in close-ups only; Campaign low-poly; planets after a colour-rule pilot"
   }
  ]
 }
