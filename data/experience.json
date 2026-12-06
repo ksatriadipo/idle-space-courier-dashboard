@@ -637,7 +637,7 @@
    "design": "FROZEN",
    "implementation": "IMPLEMENTED",
    "fidelity": "LEAD_CHECKED",
-   "human": "HUMAN_ACCEPTED",
+   "human": "IMPLEMENTATION_REVIEW",
    "note": "C1 merged [commit]: composition from pass 5, motion transcribed from the Lead builder, 1.5 s hand-off; integration 3660/3660; device check of the real hand-off pending"
   },
   {
@@ -647,7 +647,7 @@
    "design": "FROZEN",
    "implementation": "IMPLEMENTED",
    "fidelity": "PASS_WITH_MINORS",
-   "human": "HUMAN_ACCEPTED",
+   "human": "IMPLEMENTATION_REVIEW",
    "note": "C2 merged [commit]; Codex fidelity FAIL adjudicated by Lead to PASS with 2 minors (pedestal, pill button) in progress"
   },
   {
@@ -657,7 +657,7 @@
    "design": "FROZEN",
    "implementation": "IMPLEMENTED",
    "fidelity": "LEAD_CHECKED",
-   "human": "HUMAN_ACCEPTED",
+   "human": "IMPLEMENTATION_REVIEW",
    "note": "C3 merged [commit]: full-bleed diorama, markers, 8-item gallery; minor: warmer key light; integration 3651/3651"
   },
   {
@@ -665,10 +665,10 @@
    "screen": "Workshop",
    "brief": "ISSUED",
    "design": "FROZEN",
-   "implementation": "IN_PROGRESS",
-   "fidelity": "NOT_RUN",
-   "human": "HUMAN_ACCEPTED",
-   "note": "C4 Workshop / Hangar in progress"
+   "implementation": "IMPLEMENTED",
+   "fidelity": "LEAD_CHECKED",
+   "human": "IMPLEMENTATION_REVIEW",
+   "note": "C4 merged [commit] after a calm-stage fidelity pass; harness security flag audited, no violation found"
   },
   {
    "id": "RD-05",
@@ -695,10 +695,10 @@
    "screen": "Campaign HUD",
    "brief": "ISSUED",
    "design": "FROZEN",
-   "implementation": "IN_PROGRESS",
-   "fidelity": "NOT_RUN",
-   "human": "HUMAN_ACCEPTED",
-   "note": "C5 Campaign HUD in progress"
+   "implementation": "IMPLEMENTED",
+   "fidelity": "LEAD_CHECKED",
+   "human": "IMPLEMENTATION_REVIEW",
+   "note": "C5 merged [commit]; coverage 19.6-19.8 %"
   },
   {
    "id": "RD-08",
