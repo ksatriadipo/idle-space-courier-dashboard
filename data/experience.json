@@ -715,7 +715,7 @@
    "screen": "Audio reconstruction",
    "brief": "ISSUED",
    "design": "DIRECTION_CHOSEN",
-   "implementation": "IN_PROGRESS",
+   "implementation": "IMPLEMENTED",
    "fidelity": "n/a",
    "human": "HUMAN_ACCEPTED",
    "note": "D-286R-B5: Quiet Nebula only (Relay / Long Haul rejected); SFX verdict wired; rotation change pending"
@@ -745,10 +745,10 @@
    "screen": "Mid-poly pilot (r01 + Cinder)",
    "brief": "ISSUED",
    "design": "DECIDED",
-   "implementation": "NOT_STARTED",
-   "fidelity": "n/a",
-   "human": "HUMAN_ACCEPTED",
-   "note": "D-286R-B7: ALL assets to mid-poly (variant B / B2), low-poly kept as fallback; waves: rockets, planets, landmarks / galaxy, Home / props / traffic / station"
+   "implementation": "IMPLEMENTED",
+   "fidelity": "LEAD_CHECKED",
+   "human": "DIRECTOR_REVIEW",
+   "note": "D-286R-B7 all four waves merged ([commit]): rockets, 151 planets (retuned colour), 90 landmarks + 87 kits, Home / props / traffic / station; one ArtDetail.UseLow fallback; integration 3925/3925; open: part icons re-bake, s38 IoU 0.915 exception, device perf (ADB HOLD)"
   }
  ]
 }
