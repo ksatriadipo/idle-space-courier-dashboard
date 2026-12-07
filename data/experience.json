@@ -628,7 +628,7 @@
    "implementation": "IMPLEMENTED",
    "fidelity": "LEAD_CHECKED",
    "human": "HUMAN_ACCEPTED",
-   "note": "C0 merged [commit]: tokens + aliases, shared components, VectorImage icons; integration 3610/3610"
+   "note": "C0 merged [commit]: tokens + aliases, shared components, VectorImage icons; integration 3610/3610 | D-286R-D1 implementation accepted with all listed deviations"
   },
   {
    "id": "RD-01",
@@ -637,8 +637,8 @@
    "design": "FROZEN",
    "implementation": "IMPLEMENTED",
    "fidelity": "LEAD_CHECKED",
-   "human": "IMPLEMENTATION_REVIEW",
-   "note": "C1 merged [commit]: composition from pass 5, motion transcribed from the Lead builder, 1.5 s hand-off; integration 3660/3660; device check of the real hand-off pending"
+   "human": "HUMAN_ACCEPTED",
+   "note": "C1 merged [commit]: composition from pass 5, motion transcribed from the Lead builder, 1.5 s hand-off; integration 3660/3660; device check of the real hand-off pending | D-286R-D1 implementation accepted with all listed deviations"
   },
   {
    "id": "RD-02",
@@ -647,8 +647,8 @@
    "design": "FROZEN",
    "implementation": "IMPLEMENTED",
    "fidelity": "PASS_WITH_MINORS",
-   "human": "IMPLEMENTATION_REVIEW",
-   "note": "C2 merged [commit]; Codex fidelity FAIL adjudicated by Lead to PASS with 2 minors (pedestal, pill button) in progress"
+   "human": "HUMAN_ACCEPTED",
+   "note": "C2 merged [commit]; Codex fidelity FAIL adjudicated by Lead to PASS with 2 minors (pedestal, pill button) in progress | D-286R-D1 implementation accepted with all listed deviations"
   },
   {
    "id": "RD-03",
@@ -657,8 +657,8 @@
    "design": "FROZEN",
    "implementation": "IMPLEMENTED",
    "fidelity": "LEAD_CHECKED",
-   "human": "IMPLEMENTATION_REVIEW",
-   "note": "C3 merged [commit]: full-bleed diorama, markers, 8-item gallery; minor: warmer key light; integration 3651/3651"
+   "human": "HUMAN_ACCEPTED",
+   "note": "C3 merged [commit]: full-bleed diorama, markers, 8-item gallery; minor: warmer key light; integration 3651/3651 | D-286R-D1 implementation accepted with all listed deviations"
   },
   {
    "id": "RD-04",
@@ -667,28 +667,28 @@
    "design": "FROZEN",
    "implementation": "IMPLEMENTED",
    "fidelity": "LEAD_CHECKED",
-   "human": "IMPLEMENTATION_REVIEW",
-   "note": "C4 merged [commit] after a calm-stage fidelity pass; harness security flag audited, no violation found"
+   "human": "HUMAN_ACCEPTED",
+   "note": "C4 merged [commit] after a calm-stage fidelity pass; harness security flag audited, no violation found | D-286R-D1 implementation accepted with all listed deviations"
   },
   {
    "id": "RD-05",
    "screen": "Sector Map",
    "brief": "ISSUED",
-   "design": "DIRECTOR_REVIEW",
+   "design": "FROZEN",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "NOT_REVIEWED",
-   "note": "Maps designed (galaxy islands, zone route, sector map); awaiting Director"
+   "human": "HUMAN_ACCEPTED",
+   "note": "D-286R-B6 approved; C7 implementation next"
   },
   {
    "id": "RD-06",
    "screen": "Galaxy Map",
    "brief": "ISSUED",
-   "design": "DIRECTOR_REVIEW",
+   "design": "FROZEN",
    "implementation": "NOT_STARTED",
    "fidelity": "NOT_RUN",
-   "human": "NOT_REVIEWED",
-   "note": "See RD-05"
+   "human": "HUMAN_ACCEPTED",
+   "note": "D-286R-B6 approved; C7 implementation next"
   },
   {
    "id": "RD-07",
@@ -697,8 +697,8 @@
    "design": "FROZEN",
    "implementation": "IMPLEMENTED",
    "fidelity": "LEAD_CHECKED",
-   "human": "IMPLEMENTATION_REVIEW",
-   "note": "C5 merged [commit]; coverage 19.6-19.8 %"
+   "human": "HUMAN_ACCEPTED",
+   "note": "C5 merged [commit]; coverage 19.6-19.8 % | D-286R-D1 implementation accepted with all listed deviations"
   },
   {
    "id": "RD-08",
@@ -748,7 +748,7 @@
    "implementation": "NOT_STARTED",
    "fidelity": "n/a",
    "human": "HUMAN_ACCEPTED",
-   "note": "D-286R-B4: B2 showcase LOD for rockets in close-ups only; Campaign low-poly; planets after a colour-rule pilot"
+   "note": "D-286R-B7: ALL assets to mid-poly (variant B / B2), low-poly kept as fallback; waves: rockets, planets, landmarks / galaxy, Home / props / traffic / station"
   }
  ]
 }
