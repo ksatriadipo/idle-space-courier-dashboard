@@ -617,6 +617,11 @@
    "metric": "Ownership tonight",
    "value": "Claude: integration, Unity, QA, builds; Codex: 8 work packages",
    "note": "Codex: Arcade id / ja / zh 898 keys, Arcade audio, QD-06 USS, test plan, SYS-013, feature graphic, Play readiness, cross-reviews"
+  },
+  {
+   "metric": "D286R dev APK",
+   "value": "[commit] (81.1 MB)",
+   "note": "[branch] [commit]; integration 3955/3955; frozen APKs unchanged; device check HOLD (ADB)"
   }
  ],
  "redesign": [
@@ -675,20 +680,20 @@
    "screen": "Sector Map",
    "brief": "ISSUED",
    "design": "FROZEN",
-   "implementation": "NOT_STARTED",
-   "fidelity": "NOT_RUN",
+   "implementation": "IMPLEMENTED",
+   "fidelity": "LEAD_CHECKED",
    "human": "HUMAN_ACCEPTED",
-   "note": "D-286R-B6 approved; C7 implementation next"
+   "note": "C7 merged [commit]; D-286R-D2 accepted with all listed deviations"
   },
   {
    "id": "RD-06",
    "screen": "Galaxy Map",
    "brief": "ISSUED",
    "design": "FROZEN",
-   "implementation": "NOT_STARTED",
-   "fidelity": "NOT_RUN",
+   "implementation": "IMPLEMENTED",
+   "fidelity": "LEAD_CHECKED",
    "human": "HUMAN_ACCEPTED",
-   "note": "D-286R-B6 approved; C7 implementation next"
+   "note": "C7 merged [commit]; D-286R-D2 accepted with all listed deviations"
   },
   {
    "id": "RD-07",
@@ -747,8 +752,8 @@
    "design": "DECIDED",
    "implementation": "IMPLEMENTED",
    "fidelity": "LEAD_CHECKED",
-   "human": "DIRECTOR_REVIEW",
-   "note": "D-286R-B7 all four waves merged ([commit]): rockets, 151 planets (retuned colour), 90 landmarks + 87 kits, Home / props / traffic / station; one ArtDetail.UseLow fallback; integration 3925/3925; open: part icons re-bake, s38 IoU 0.915 exception, device perf (ADB HOLD)"
+   "human": "HUMAN_ACCEPTED",
+   "note": "D-286R-B7 all four waves merged ([commit]): rockets, 151 planets (retuned colour), 90 landmarks + 87 kits, Home / props / traffic / station; one ArtDetail.UseLow fallback; integration 3925/3925; open: part icons re-bake, s38 IoU 0.915 exception, device perf (ADB HOLD) | D-286R-D2 accepted"
   }
  ]
 }
